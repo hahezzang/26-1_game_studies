@@ -1,0 +1,34 @@
+query_id,frame,game,query,published_after,published_before,note
+A-R01,A,rdr2,red dead redemption 2 review,,,
+A-R02,A,rdr2,rdr2 review,,,
+A-R03,A,rdr2,rdr2 first impressions,,,
+A-R04,A,rdr2,rdr2 gameplay,,,
+A-R05,A,rdr2,is rdr2 worth it,,,
+A-R06,A,rdr2,rdr2 in 2026,,,W3 retrospective
+A-R07,A,rdr2,red dead redemption 2 review,2018-10-01T00:00:00Z,2019-01-01T00:00:00Z,W1 launch uploads
+A-R08,A,rdr2,red dead redemption 2 gameplay,2018-10-01T00:00:00Z,2019-01-01T00:00:00Z,W1 launch uploads
+A-R09,A,rdr2,red dead redemption 2 pc review,2019-11-01T00:00:00Z,2020-01-01T00:00:00Z,W2 PC launch uploads
+A-G01,A,gta6,gta 6 review,,,
+A-G02,A,gta6,gta vi review,,,
+A-G03,A,gta6,gta 6 first impressions,,,
+A-G04,A,gta6,gta 6 gameplay,,,
+A-G05,A,gta6,is gta 6 worth it,,,
+A-B01,A,both,rdr2 vs gta 6,,,comparison
+A-B02,A,both,gta 6 vs red dead redemption 2,,,comparison
+B-R01,B,rdr2,rdr2 slow,,,
+B-R02,B,rdr2,rdr2 pacing,,,
+B-R03,B,rdr2,rdr2 too realistic,,,
+B-R04,B,rdr2,rdr2 boring,,,
+B-R05,B,rdr2,rdr2 animations,,,
+B-R06,B,rdr2,rdr2 tedious,,,
+B-R07,B,rdr2,rdr2 faster animations mod,,,mod practice
+B-R08,B,rdr2,rdr2 fast travel,,,
+B-G01,B,gta6,gta 6 slow,,,
+B-G02,B,gta6,gta 6 pacing,,,
+B-G03,B,gta6,gta 6 too realistic,,,
+B-G04,B,gta6,gta 6 animations,,,
+B-G05,B,gta6,gta 6 boring,,,
+B-G06,B,gta6,gta 6 realism,,,
+B-G07,B,gta6,gta 6 scooter bros,,,
+B-G08,B,gta6,gta 6 too fast rockstar,,,event 2026-10-29
+B-G09,B,gta6,gta 6 slower than gta 5,,,event 2026-10-29

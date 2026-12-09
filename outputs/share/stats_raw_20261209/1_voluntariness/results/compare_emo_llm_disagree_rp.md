@@ -1,0 +1,22 @@
+# LLM vs classifier polarity disagreements (rp), most-liked first
+
+- LLM **negative** / classifier **positive** [bongnudo1, 719 likes, F/F] 싸울때 텐션 50 민원전화 받을때 텐션 1.15  ㅋㅋㅋㅋ
+- LLM **negative** / classifier **positive** [kongbap, 446 likes, F/F] 5:22 택시 3연 갈ㅋㅋㅋㅋ
+- LLM **negative** / classifier **positive** [bongnudo1, 435 likes, V/V] 15:50 느와르 영화가 필요가 없다. 진짜 낭만 지리네.
+- LLM **negative** / classifier **positive** [bongnudo2, 395 likes, F/F] 이번 편은 프롤로그 형식으로 짧게 준비했습니다. 다음 부터는 긴 러닝타임 봉누도2가 올라올 예정이니, 많은 관심과 사랑 부탁드립니다. 또한 열흘이라는 긴 시간 동안 기다려주신 분들께 다시한번 사죄의 말씀과, 감사하다는 말씀을 같이 전달하고싶습니다. 항상 사랑합니다
+- LLM **negative** / classifier **positive** [bongnudo2, 366 likes, F/F] 드디어 새 화가 나왔구나.... 기다리느라 죽는줄 알았다 레나야
+- LLM **negative** / classifier **positive** [kongbap, 357 likes, F/F] 26:56 여기부터 시작되는 연쇄 치료마 미치겠네 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ
+- LLM **negative** / classifier **positive** [bongnudo1, 299 likes, F/F] 봉누도에 운전못하는 사람이 하도 많아서 절망적이어도 얼마나 절망적이겠어했는데 이정도면 역대급인데 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ
+- LLM **positive** / classifier **negative** [bongnudo1, 293 likes, V/V] 제일 낮은 곳에서 제일 높은 곳으로 가는 게 낭만 치사량임
+- LLM **negative** / classifier **positive** [bongnudo2, 281 likes, I/F] 멀리서 보는데 진짜 골때리긴 했음 ㅋㅋㅋㅋㅋ
+- LLM **negative** / classifier **positive** [bongnudo1, 276 likes, F/F] 아 이 편집을 기다림ㅋㅋㅋㅋㅋㅋ
+- LLM **negative** / classifier **positive** [bongnudo2, 263 likes, V/F] 11:38 뭘 멋있습니까야 멀리갑니까지 ㅋㅋㅋ
+- LLM **negative** / classifier **positive** [bongnudo1, 151 likes, F/F] 7시간짜리 영화 본 것 같았습니다. 처음부터 마지막까지 낭만 지렸습니다 행님! 항상 응원하고 있습니다 새해 복 많이받으십셔 행님!
+- LLM **negative** / classifier **positive** [bongnudo2, 125 likes, V/V] 아니 알파노 저기요 개웃기네 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ 개그는 반복 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ
+- LLM **negative** / classifier **positive** [kongbap, 110 likes, F/F] 요즘 정상화 안이끼 둘 다 정주행하고 레드반점 편집본 언제 올라오나만 기다리고 있다..
+- LLM **negative** / classifier **positive** [bongnudo1, 109 likes, F/F] 어~ 퇴한아~ 영상 좀 많이 올려라~ 어~ 이것만 기다리고 있다~
+- LLM **negative** / classifier **positive** [bongnudo1, 104 likes, V/V] 0:57 인민택심다~ 무한반복용ㅋㅋㅋㅋㅋㅋㅋㅋ
+- LLM **negative** / classifier **positive** [bongnudo1, 98 likes, F/F] 3보 택시는 실존한다!
+- LLM **negative** / classifier **positive** [kongbap, 97 likes, F/F] 김실망 뒤에서 기다리는게 개웃기네 진짜 ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ
+- LLM **negative** / classifier **positive** [bongnudo2, 95 likes, F/F] 진짜 이것만 기다리면서 핸드폰 위에 유튜브 창뜨나 안뜨나 진짜 보고 있었다 헤드형 진짜 사랑해 헤드형밖에 안보인다
+- LLM **negative** / classifier **positive** [bongnudo1, 73 likes, I/F] 아니 어떻게 딱 소팰때 장나마스떼가 택시타고오냐고 ㅋㅋㅋㅋ

@@ -1,0 +1,3 @@
+thread_id,game,environment,subreddit,created_utc,retrieved_utc,query,theme_stratum,selection_status,selection_reason,access_method,source_url,sample_phase,temporal_component
+SYN-T1,Minecraft,Minecraft,SYNTHETIC_TEST,2025-03-01T12:00:00Z,2026-01-03T09:00:00Z,SYNTHETIC QUERY A,possibilities_and_constraints,included,I1|I2|I3|I4|I5,SYNTHETIC - no real access,,pilot,contemporary
+SYN-T2,GTA V,FiveM,SYNTHETIC_TEST,2025-04-01T12:00:00Z,2026-01-03T09:00:00Z,SYNTHETIC QUERY B,player_driven_practices,included,I1|I2|I3|I4|I5,SYNTHETIC - no real access,,pilot,contemporary

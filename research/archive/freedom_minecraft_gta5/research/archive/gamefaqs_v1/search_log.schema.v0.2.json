@@ -1,0 +1,25 @@
+{
+  "name": "search_log",
+  "version": "0.2",
+  "description": "One row per executed search (protocol 3.3 step 3). Platform-neutral since v0.2 (decision D-017); v0.1 (Reddit) is archived in research/archive/reddit/. File: research/search_log.csv.",
+  "format": "CSV, UTF-8, header row required. search_datetime_utc is ISO 8601 UTC with trailing Z.",
+  "fields": [
+    {"name": "search_id", "type": "id", "required": true, "unique": true, "description": "e.g. S0001"},
+    {"name": "search_datetime_utc", "type": "datetime_utc", "required": true, "description": "When the search was run (UTC). KST minus 9 hours."},
+    {"name": "searcher", "type": "string", "required": true, "description": "Team member initials (not a site username)."},
+    {"name": "source_platform", "type": "enum", "required": true, "allowed": ["gamefaqs", "reddit"]},
+    {"name": "game", "type": "enum", "required": true, "allowed": ["Minecraft", "GTA V"]},
+    {"name": "community", "type": "string", "required": true, "description": "Board or community name as shown on the site, e.g. 'Minecraft (PC)' or 'Grand Theft Auto Online (PS4)'. 'site-wide' for searches across boards."},
+    {"name": "community_id", "type": "id", "required": false, "description": "Numeric board id from the board URL, if any (e.g. 606524 in /boards/606524-minecraft)."},
+    {"name": "community_platform", "type": "string", "required": false, "description": "Hardware platform of the board (PC, PS4, PS5, Xbox One, Switch, ...)."},
+    {"name": "theme_stratum", "type": "enum", "required": true, "allowed": ["freedom_and_constraints", "creative_agency", "player_defined_play"], "description": "Pilot theme this search serves (protocol 2.3)."},
+    {"name": "query", "type": "string", "required": true, "description": "Exact text entered. Use '(browse)' when browsing a topic list without a query."},
+    {"name": "theme", "type": "enum", "required": false, "allowed": ["freedom", "transformation", "agency", "authorship"], "description": "Keyword-theme row from protocol 3.1, if the query came from that table."},
+    {"name": "retrieval_method", "type": "string", "required": true, "description": "e.g. 'manual: GameFAQs board topic search', 'manual: board browsing'. Must be a method approved in research/decisions.md."},
+    {"name": "sort_and_time_filter", "type": "string", "required": false, "description": "Sort order, filters, pages viewed, so the search can be repeated."},
+    {"name": "results_viewed", "type": "integer", "required": false, "minimum": 0},
+    {"name": "candidates_logged", "type": "integer", "required": false, "minimum": 0, "description": "Number of rows this search added to screening_log.csv."},
+    {"name": "access_limitations", "type": "string", "required": false, "description": "Errors, login walls, purged/archived topics, missing results."},
+    {"name": "notes", "type": "string", "required": false}
+  ]
+}

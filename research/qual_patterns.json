@@ -1,0 +1,36 @@
+{
+  "version": "0.1-draft",
+  "note": "Rule-based first pass for codebook.md S1 and S3. Patterns are case-insensitive and auditable; a human reads a stratified sample afterwards and the rules are revised from what they find. Never treated as final codes (README rule 3).",
+  "S1_dimension": {
+    "animation": ["animation", "animat", "looting", "loot ", "skinning", "pick(ing)? up", "clunky", "input", "controls? (are|feel|is)", "button", "responsive", "janky", "stiff"],
+    "travel": ["fast travel", "travel", "horse", "riding", "ride ", "driving", "drive ", "walk(ing)? (to|back|across|there)", "get(ting)? (there|around)", "taxi", "map is (so )?big", "distance"],
+    "clock": ["day.?night", "time of day", "wait(ing)? for", "real.?time", "clock"],
+    "story": ["pacing", "paced", "pace of", "chapter", "mission", "story drags", "epilogue", "intro", "first \\d+ hours", "slow start", "slow burn", "prologue"],
+    "chores": ["chore", "eat(ing)?", "sleep(ing)?", "bath", "shav", "feed", "camp", "upkeep", "maintenance", "clean(ing)?", "grooming", "cook(ing)?", "weight"],
+    "ui": ["menu", "inventory", "satchel", "catalog", "wheel", "ui ", "interface"],
+    "performance": ["fps", "frame ?rate", "lag", "loading", "load time", "stutter", "30 ?f"],
+    "online_grind": ["grind", "online", "gta ?o", "lobby", "shark card", "payout", "money"]
+  },
+  "S3_frame": {
+    "realism_fidelity": ["realis", "realism", "authentic", "lifelike", "true to life", "simulat", "detail", "immers", "believab"],
+    "setting_fit": ["western", "wild west", "cowboy", "1899", "era", "period", "setting", "atmosphere", "vibe", "tone", "fits the", "suits the"],
+    "roleplay": ["roleplay", "role.?play", "rp ", "in character", "live in", "be arthur", "self.?insert"],
+    "relaxation": ["relax", "chill", "calm", "cozy", "comfy", "unwind", "therapeutic", "peaceful", "meditat", "take (my|your) time", "no rush", "savor", "savour"],
+    "commercial": ["padding", "pad(s|ded)? the", "artificial", "filler", "waste (my|your) time", "stretch", "microtransaction", "shark card", "engagement", "on purpose", "greed"],
+    "technical_limit": ["engine", "hardware", "console", "limitation", "couldn't", "ps3", "old gen"],
+    "labor": ["crunch", "100.?hour", "dev(eloper)?s worked", "overwork", "animators"]
+  },
+  "S4_time_norm": {
+    "efficiency": ["waste(s|d)? (my|your|our) time", "respect (my|your) time", "i have a job", "don't have time", "ain't got time", "no time", "time sink", "life is short", "get to the point", "just let me"],
+    "slow_accepting": ["take (my|your|it) (time|slow)", "slow down", "no rush", "in no hurry", "enjoy the ride", "soak it in", "stop and"]
+  },
+  "S5_agency": {
+    "stasis": ["forced", "force(s|d) you", "makes you", "have to wait", "can't skip", "unskippable", "no choice", "every time"],
+    "stillness": ["i like to", "i enjoy", "i just ride", "i spend hours", "sometimes i", "love to just", "i would just"]
+  },
+  "S6_trajectory": {
+    "neg_to_pos": ["at first", "hated it at first", "took me", "once i", "after chapter", "grew on me", "now i love", "came back", "second playthrough", "gets good"],
+    "pos_to_neg": ["got old", "wore off", "burn(ed|t) out", "got tired", "started to drag", "after a while"],
+    "quit": ["gave up", "quit", "dropped it", "never finished", "uninstall", "refund", "couldn't get through", "put it down"]
+  }
+}

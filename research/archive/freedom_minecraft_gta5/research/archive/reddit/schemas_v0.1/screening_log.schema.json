@@ -1,0 +1,46 @@
+{
+  "name": "screening_log",
+  "version": "0.1",
+  "description": "One row per screened candidate thread (protocol 3.3 steps 4-5). File: research/screening_log.csv.",
+  "format": "CSV, UTF-8, header row required. Datetimes are ISO 8601 UTC with trailing Z. Criterion lists are '|'-separated.",
+  "criteria": {
+    "inclusion": {
+      "I1": "Discusses freedom, agency, game constraints, creativity, or user-created content.",
+      "I2": "Contains relevant player experiences, evaluations, or disagreements.",
+      "I3": "Identifiable as Minecraft or a specific GTA V environment.",
+      "I4": "Falls within the selected sampling period.",
+      "I5": "Accessible through permitted collection methods."
+    },
+    "exclusion": {
+      "E1": "Unrelated to the research questions.",
+      "E2": "Only technical troubleshooting without relevant discussion of freedom or creation.",
+      "E3": "Duplicate or cross-posted version of previously included material.",
+      "E4": "Advertisement, spam, or deleted content without usable context.",
+      "E5": "Cannot be accessed under the applicable platform or community rules."
+    }
+  },
+  "fields": [
+    {"name": "screening_id", "type": "id", "required": true, "unique": true, "description": "e.g. X0001"},
+    {"name": "search_id", "type": "id", "required": true, "references": "search_log.search_id"},
+    {"name": "candidate_thread_id", "type": "id", "required": true},
+    {"name": "game", "type": "enum", "required": true, "allowed": ["Minecraft", "GTA V"]},
+    {"name": "environment", "type": "enum", "required": true, "allowed": ["Minecraft", "GTA V single-player", "GTA Online", "FiveM", "unclear"]},
+    {"name": "subreddit", "type": "string", "required": true},
+    {"name": "thread_created_utc", "type": "datetime_utc", "required": false},
+    {"name": "screened_utc", "type": "datetime_utc", "required": true},
+    {"name": "screener", "type": "string", "required": true, "description": "Team member initials."},
+    {"name": "sample_phase", "type": "enum", "required": true, "allowed": ["pilot", "main"]},
+    {"name": "theme_stratum", "type": "enum", "required": false, "allowed": ["freedom_and_constraints", "creative_agency", "player_defined_play"]},
+    {"name": "decision", "type": "enum", "required": true, "allowed": ["include", "exclude", "defer"]},
+    {"name": "inclusion_criteria_met", "type": "criteria_list", "required": false, "allowed_prefix": "I"},
+    {"name": "exclusion_reasons", "type": "criteria_list", "required": false, "allowed_prefix": "E"},
+    {"name": "duplicate_of", "type": "id", "required": false, "description": "candidate_thread_id of the earlier copy when E3 applies."},
+    {"name": "notes", "type": "string", "required": false}
+  ],
+  "row_rules": [
+    "decision=include requires all of I1-I5 in inclusion_criteria_met, no exclusion_reasons, and a theme_stratum.",
+    "decision=exclude requires at least one exclusion reason.",
+    "E3 requires duplicate_of.",
+    "A candidate_thread_id may be included at most once."
+  ]
+}

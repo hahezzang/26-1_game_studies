@@ -1,0 +1,286 @@
+search_id,run_utc,query_id,frame,game,query,published_after,published_before,relevance_language,order,n_results,total_results_estimate,quota_units,video_duration,page,round
+S20261201-A-R01,2026-12-01T06:04:38Z,A-R01,A,rdr2,red dead redemption 2 review,,,en,relevance,50,1000000,100,,,pilot
+S20261201-A-R02,2026-12-01T06:04:38Z,A-R02,A,rdr2,rdr2 review,,,en,relevance,50,1000000,100,,,pilot
+S20261201-A-R03,2026-12-01T06:04:39Z,A-R03,A,rdr2,rdr2 first impressions,,,en,relevance,50,1000000,100,,,pilot
+S20261201-A-R04,2026-12-01T06:04:39Z,A-R04,A,rdr2,rdr2 gameplay,,,en,relevance,50,1000000,100,,,pilot
+S20261201-A-R05,2026-12-01T06:04:40Z,A-R05,A,rdr2,is rdr2 worth it,,,en,relevance,50,1000000,100,,,pilot
+S20261201-A-R06,2026-12-01T06:04:40Z,A-R06,A,rdr2,rdr2 in 2026,,,en,relevance,50,1000000,100,,,pilot
+S20261201-A-R07,2026-12-01T06:04:41Z,A-R07,A,rdr2,red dead redemption 2 review,2018-10-01T00:00:00Z,2019-01-01T00:00:00Z,en,relevance,50,637229,100,,,pilot
+S20261201-A-R08,2026-12-01T06:04:41Z,A-R08,A,rdr2,red dead redemption 2 gameplay,2018-10-01T00:00:00Z,2019-01-01T00:00:00Z,en,relevance,50,982961,100,,,pilot
+S20261201-A-R09,2026-12-01T06:04:42Z,A-R09,A,rdr2,red dead redemption 2 pc review,2019-11-01T00:00:00Z,2020-01-01T00:00:00Z,en,relevance,50,207736,100,,,pilot
+S20261201-A-G01,2026-12-01T06:04:42Z,A-G01,A,gta6,gta 6 review,,,en,relevance,50,1000000,100,,,pilot
+S20261201-A-G02,2026-12-01T06:04:43Z,A-G02,A,gta6,gta vi review,,,en,relevance,50,1000000,100,,,pilot
+S20261201-A-G03,2026-12-01T06:04:43Z,A-G03,A,gta6,gta 6 first impressions,,,en,relevance,50,1000000,100,,,pilot
+S20261201-A-G04,2026-12-01T06:04:43Z,A-G04,A,gta6,gta 6 gameplay,,,en,relevance,50,1000000,100,,,pilot
+S20261201-A-G05,2026-12-01T06:04:44Z,A-G05,A,gta6,is gta 6 worth it,,,en,relevance,50,1000000,100,,,pilot
+S20261201-A-B01,2026-12-01T06:04:45Z,A-B01,A,both,rdr2 vs gta 6,,,en,relevance,50,1000000,100,,,pilot
+S20261201-A-B02,2026-12-01T06:04:45Z,A-B02,A,both,gta 6 vs red dead redemption 2,,,en,relevance,50,1000000,100,,,pilot
+S20261201-B-R01,2026-12-01T06:04:46Z,B-R01,B,rdr2,rdr2 slow,,,en,relevance,50,1000000,100,,,pilot
+S20261201-B-R02,2026-12-01T06:04:46Z,B-R02,B,rdr2,rdr2 pacing,,,en,relevance,50,255988,100,,,pilot
+S20261201-B-R03,2026-12-01T06:04:46Z,B-R03,B,rdr2,rdr2 too realistic,,,en,relevance,50,1000000,100,,,pilot
+S20261201-B-R04,2026-12-01T06:04:47Z,B-R04,B,rdr2,rdr2 boring,,,en,relevance,50,1000000,100,,,pilot
+S20261201-B-R05,2026-12-01T06:04:47Z,B-R05,B,rdr2,rdr2 animations,,,en,relevance,50,1000000,100,,,pilot
+S20261201-B-R06,2026-12-01T06:04:47Z,B-R06,B,rdr2,rdr2 tedious,,,en,relevance,50,1000000,100,,,pilot
+S20261201-B-R07,2026-12-01T06:04:48Z,B-R07,B,rdr2,rdr2 faster animations mod,,,en,relevance,50,754646,100,,,pilot
+S20261201-B-R08,2026-12-01T06:04:48Z,B-R08,B,rdr2,rdr2 fast travel,,,en,relevance,50,1000000,100,,,pilot
+S20261201-B-G01,2026-12-01T06:04:49Z,B-G01,B,gta6,gta 6 slow,,,en,relevance,50,1000000,100,,,pilot
+S20261201-B-G02,2026-12-01T06:04:49Z,B-G02,B,gta6,gta 6 pacing,,,en,relevance,50,1000000,100,,,pilot
+S20261201-B-G03,2026-12-01T06:04:50Z,B-G03,B,gta6,gta 6 too realistic,,,en,relevance,50,1000000,100,,,pilot
+S20261201-B-G04,2026-12-01T06:04:50Z,B-G04,B,gta6,gta 6 animations,,,en,relevance,50,1000000,100,,,pilot
+S20261201-B-G05,2026-12-01T06:04:51Z,B-G05,B,gta6,gta 6 boring,,,en,relevance,50,1000000,100,,,pilot
+S20261201-B-G06,2026-12-01T06:04:51Z,B-G06,B,gta6,gta 6 realism,,,en,relevance,50,1000000,100,,,pilot
+S20261201-B-G07,2026-12-01T06:04:52Z,B-G07,B,gta6,gta 6 scooter bros,,,en,relevance,50,1000000,100,,,pilot
+S20261201-B-G08,2026-12-01T06:04:52Z,B-G08,B,gta6,gta 6 too fast rockstar,,,en,relevance,50,1000000,100,,,pilot
+S20261201-B-G09,2026-12-01T06:04:52Z,B-G09,B,gta6,gta 6 slower than gta 5,,,en,relevance,50,1000000,100,,,pilot
+M-MA-G01-medium-p1,2026-12-01T06:25:26Z,MA-G01,A,gta6,gta 6 review,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-G01-medium-p2,2026-12-01T06:25:27Z,MA-G01,A,gta6,gta 6 review,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-G01-long-p1,2026-12-01T06:25:28Z,MA-G01,A,gta6,gta 6 review,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-G02-medium-p1,2026-12-01T06:25:28Z,MA-G02,A,gta6,gta vi review,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-G02-medium-p2,2026-12-01T06:25:29Z,MA-G02,A,gta6,gta vi review,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-G02-long-p1,2026-12-01T06:25:29Z,MA-G02,A,gta6,gta vi review,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-G03-medium-p1,2026-12-01T06:25:30Z,MA-G03,A,gta6,gta 6 honest review,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-G03-medium-p2,2026-12-01T06:25:30Z,MA-G03,A,gta6,gta 6 honest review,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-G03-long-p1,2026-12-01T06:25:31Z,MA-G03,A,gta6,gta 6 honest review,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-G04-medium-p1,2026-12-01T06:25:31Z,MA-G04,A,gta6,gta 6 first impressions,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-G04-medium-p2,2026-12-01T06:25:32Z,MA-G04,A,gta6,gta 6 first impressions,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-G04-long-p1,2026-12-01T06:25:32Z,MA-G04,A,gta6,gta 6 first impressions,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-G05-medium-p1,2026-12-01T06:25:32Z,MA-G05,A,gta6,gta 6 impressions after hours,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-G05-medium-p2,2026-12-01T06:25:33Z,MA-G05,A,gta6,gta 6 impressions after hours,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-G05-long-p1,2026-12-01T06:25:33Z,MA-G05,A,gta6,gta 6 impressions after hours,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-G06-medium-p1,2026-12-01T06:25:34Z,MA-G06,A,gta6,gta 6 gameplay,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-G06-medium-p2,2026-12-01T06:25:36Z,MA-G06,A,gta6,gta 6 gameplay,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-G06-long-p1,2026-12-01T06:25:37Z,MA-G06,A,gta6,gta 6 gameplay,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-G07-medium-p1,2026-12-01T06:25:38Z,MA-G07,A,gta6,gta 6 walkthrough part 1,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-G07-medium-p2,2026-12-01T06:25:39Z,MA-G07,A,gta6,gta 6 walkthrough part 1,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-G07-long-p1,2026-12-01T06:25:39Z,MA-G07,A,gta6,gta 6 walkthrough part 1,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-G08-medium-p1,2026-12-01T06:25:40Z,MA-G08,A,gta6,is gta 6 worth it,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-G08-medium-p2,2026-12-01T06:25:40Z,MA-G08,A,gta6,is gta 6 worth it,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-G08-long-p1,2026-12-01T06:25:41Z,MA-G08,A,gta6,is gta 6 worth it,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-G09-medium-p1,2026-12-01T06:25:41Z,MA-G09,A,gta6,gta 6 before you buy,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-G09-medium-p2,2026-12-01T06:25:42Z,MA-G09,A,gta6,gta 6 before you buy,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-G09-long-p1,2026-12-01T06:25:42Z,MA-G09,A,gta6,gta 6 before you buy,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-G10-medium-p1,2026-12-01T06:25:43Z,MA-G10,A,gta6,gta 6 story,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-G10-medium-p2,2026-12-01T06:25:43Z,MA-G10,A,gta6,gta 6 story,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-G10-long-p1,2026-12-01T06:25:44Z,MA-G10,A,gta6,gta 6 story,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-G11-medium-p1,2026-12-01T06:25:45Z,MA-G11,A,gta6,gta 6 open world,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-G11-medium-p2,2026-12-01T06:25:46Z,MA-G11,A,gta6,gta 6 open world,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-G11-long-p1,2026-12-01T06:25:46Z,MA-G11,A,gta6,gta 6 open world,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-G12-medium-p1,2026-12-01T06:25:47Z,MA-G12,A,gta6,gta 6 things you need to know,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-G12-medium-p2,2026-12-01T06:25:47Z,MA-G12,A,gta6,gta 6 things you need to know,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-G12-long-p1,2026-12-01T06:25:48Z,MA-G12,A,gta6,gta 6 things you need to know,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-G13-medium-p1,2026-12-01T06:25:49Z,MA-G13,A,gta6,gta 6 trailer reaction,2023-12-01T00:00:00Z,2026-10-29T00:00:00Z,en,relevance,50,1000000,100,medium,1,r1
+M-MA-G13-medium-p2,2026-12-01T06:25:50Z,MA-G13,A,gta6,gta 6 trailer reaction,2023-12-01T00:00:00Z,2026-10-29T00:00:00Z,en,relevance,50,1000000,100,medium,2,r1
+M-MA-G13-long-p1,2026-12-01T06:25:50Z,MA-G13,A,gta6,gta 6 trailer reaction,2023-12-01T00:00:00Z,2026-10-29T00:00:00Z,en,relevance,50,1000000,100,long,1,r1
+M-MA-G14-medium-p1,2026-12-01T21:42:13Z,MA-G14,A,gta6,gta 6 gameplay analysis,2023-12-01T00:00:00Z,2026-10-29T00:00:00Z,en,relevance,50,1000000,100,medium,1,r1
+M-MA-G14-medium-p2,2026-12-01T21:42:14Z,MA-G14,A,gta6,gta 6 gameplay analysis,2023-12-01T00:00:00Z,2026-10-29T00:00:00Z,en,relevance,50,1000000,100,medium,2,r1
+M-MA-G14-long-p1,2026-12-01T21:42:15Z,MA-G14,A,gta6,gta 6 gameplay analysis,2023-12-01T00:00:00Z,2026-10-29T00:00:00Z,en,relevance,50,1000000,100,long,1,r1
+M-MA-G15-medium-p1,2026-12-01T21:42:15Z,MA-G15,A,gta6,gta 6,2026-10-29T00:00:00Z,2026-11-19T00:00:00Z,en,relevance,50,1000000,100,medium,1,r1
+M-MA-G15-medium-p2,2026-12-01T21:42:16Z,MA-G15,A,gta6,gta 6,2026-10-29T00:00:00Z,2026-11-19T00:00:00Z,en,relevance,50,1000000,100,medium,2,r1
+M-MA-G15-long-p1,2026-12-01T21:42:17Z,MA-G15,A,gta6,gta 6,2026-10-29T00:00:00Z,2026-11-19T00:00:00Z,en,relevance,50,1000000,100,long,1,r1
+M-MA-G16-medium-p1,2026-12-01T21:42:17Z,MA-G16,A,gta6,grand theft auto vi,2026-11-19T00:00:00Z,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-G16-medium-p2,2026-12-01T21:42:18Z,MA-G16,A,gta6,grand theft auto vi,2026-11-19T00:00:00Z,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-G16-long-p1,2026-12-01T21:42:19Z,MA-G16,A,gta6,grand theft auto vi,2026-11-19T00:00:00Z,,en,relevance,50,1000000,100,long,1,r1
+M-MB-G01-medium-p1,2026-12-01T21:42:19Z,MB-G01,B,gta6,gta 6 slow,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-G01-medium-p2,2026-12-01T21:42:20Z,MB-G01,B,gta6,gta 6 slow,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-G01-long-p1,2026-12-01T21:42:21Z,MB-G01,B,gta6,gta 6 slow,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-G02-medium-p1,2026-12-01T21:42:22Z,MB-G02,B,gta6,gta 6 pacing,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-G02-medium-p2,2026-12-01T21:42:22Z,MB-G02,B,gta6,gta 6 pacing,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-G02-long-p1,2026-12-01T21:42:23Z,MB-G02,B,gta6,gta 6 pacing,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-G03-medium-p1,2026-12-01T21:42:23Z,MB-G03,B,gta6,gta 6 slow start,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-G03-medium-p2,2026-12-01T21:42:24Z,MB-G03,B,gta6,gta 6 slow start,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-G03-long-p1,2026-12-01T21:42:24Z,MB-G03,B,gta6,gta 6 slow start,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-G04-medium-p1,2026-12-01T21:42:24Z,MB-G04,B,gta6,gta 6 too realistic,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-G04-medium-p2,2026-12-01T21:42:25Z,MB-G04,B,gta6,gta 6 too realistic,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-G04-long-p1,2026-12-01T21:42:26Z,MB-G04,B,gta6,gta 6 too realistic,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-G05-medium-p1,2026-12-01T21:42:27Z,MB-G05,B,gta6,gta 6 realism,,,en,relevance,50,967845,100,medium,1,r1
+M-MB-G05-medium-p2,2026-12-01T21:42:27Z,MB-G05,B,gta6,gta 6 realism,,,en,relevance,50,967845,100,medium,2,r1
+M-MB-G05-long-p1,2026-12-01T21:42:28Z,MB-G05,B,gta6,gta 6 realism,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-G06-medium-p1,2026-12-01T21:42:28Z,MB-G06,B,gta6,gta 6 boring,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-G06-medium-p2,2026-12-01T21:42:29Z,MB-G06,B,gta6,gta 6 boring,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-G06-long-p1,2026-12-01T21:42:29Z,MB-G06,B,gta6,gta 6 boring,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-G07-medium-p1,2026-12-01T21:42:30Z,MB-G07,B,gta6,gta 6 tedious,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-G07-medium-p2,2026-12-01T21:42:30Z,MB-G07,B,gta6,gta 6 tedious,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-G07-long-p1,2026-12-01T21:42:31Z,MB-G07,B,gta6,gta 6 tedious,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-G08-medium-p1,2026-12-01T21:42:31Z,MB-G08,B,gta6,gta 6 animations,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-G08-medium-p2,2026-12-01T21:42:32Z,MB-G08,B,gta6,gta 6 animations,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-G08-long-p1,2026-12-01T21:42:32Z,MB-G08,B,gta6,gta 6 animations,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-G09-medium-p1,2026-12-01T21:42:33Z,MB-G09,B,gta6,gta 6 problems,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-G09-medium-p2,2026-12-01T21:42:33Z,MB-G09,B,gta6,gta 6 problems,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-G09-long-p1,2026-12-01T21:42:34Z,MB-G09,B,gta6,gta 6 problems,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-G10-medium-p1,2026-12-01T21:42:34Z,MB-G10,B,gta6,gta 6 disappointing,,,en,relevance,50,660746,100,medium,1,r1
+M-MB-G10-medium-p2,2026-12-01T21:42:35Z,MB-G10,B,gta6,gta 6 disappointing,,,en,relevance,50,677916,100,medium,2,r1
+M-MB-G10-long-p1,2026-12-01T21:42:35Z,MB-G10,B,gta6,gta 6 disappointing,,,en,relevance,50,602155,100,long,1,r1
+M-MB-G11-medium-p1,2026-12-01T21:42:35Z,MB-G11,B,gta6,gta 6 scooter bros,,,en,relevance,50,705122,100,medium,1,r1
+M-MB-G11-medium-p2,2026-12-01T21:42:36Z,MB-G11,B,gta6,gta 6 scooter bros,,,en,relevance,50,699415,100,medium,2,r1
+M-MB-G11-long-p1,2026-12-01T21:42:37Z,MB-G11,B,gta6,gta 6 scooter bros,,,en,relevance,50,616796,100,long,1,r1
+M-MB-G12-medium-p1,2026-12-01T21:42:37Z,MB-G12,B,gta6,gta 6 slower than gta 5,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-G12-medium-p2,2026-12-01T21:42:37Z,MB-G12,B,gta6,gta 6 slower than gta 5,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-G12-long-p1,2026-12-01T21:42:38Z,MB-G12,B,gta6,gta 6 slower than gta 5,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-G13-medium-p1,2026-12-01T21:42:38Z,MB-G13,B,gta6,gta 6 critical review,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-G13-medium-p2,2026-12-01T21:42:39Z,MB-G13,B,gta6,gta 6 critical review,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-G13-long-p1,2026-12-01T21:42:39Z,MB-G13,B,gta6,gta 6 critical review,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-G14-medium-p1,2026-12-01T21:42:40Z,MB-G14,B,gta6,gta 6 walking simulator,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-G14-medium-p2,2026-12-01T21:42:40Z,MB-G14,B,gta6,gta 6 walking simulator,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-G14-long-p1,2026-12-01T21:42:41Z,MB-G14,B,gta6,gta 6 walking simulator,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-B01-medium-p1,2026-12-01T21:42:41Z,MA-B01,A,both,rdr2 vs gta 6,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-B01-medium-p2,2026-12-01T21:42:42Z,MA-B01,A,both,rdr2 vs gta 6,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-B01-long-p1,2026-12-01T21:42:42Z,MA-B01,A,both,rdr2 vs gta 6,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-B02-medium-p1,2026-12-01T21:42:43Z,MA-B02,A,both,gta 6 vs red dead redemption 2,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-B02-medium-p2,2026-12-01T21:42:43Z,MA-B02,A,both,gta 6 vs red dead redemption 2,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-B02-long-p1,2026-12-01T21:42:44Z,MA-B02,A,both,gta 6 vs red dead redemption 2,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-B03-medium-p1,2026-12-01T21:42:44Z,MA-B03,A,both,gta 6 compared to rdr2,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-B03-medium-p2,2026-12-01T21:42:44Z,MA-B03,A,both,gta 6 compared to rdr2,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-B03-long-p1,2026-12-01T21:42:45Z,MA-B03,A,both,gta 6 compared to rdr2,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-R01-medium-p1,2026-12-01T21:42:45Z,MA-R01,A,rdr2,red dead redemption 2 review,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-R01-medium-p2,2026-12-01T21:42:46Z,MA-R01,A,rdr2,red dead redemption 2 review,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-R01-long-p1,2026-12-01T21:42:46Z,MA-R01,A,rdr2,red dead redemption 2 review,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-R02-medium-p1,2026-12-01T21:42:47Z,MA-R02,A,rdr2,rdr2 review,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-R02-medium-p2,2026-12-01T21:42:47Z,MA-R02,A,rdr2,rdr2 review,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-R02-long-p1,2026-12-01T21:42:48Z,MA-R02,A,rdr2,rdr2 review,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-R03-medium-p1,2026-12-01T21:42:48Z,MA-R03,A,rdr2,rdr2 honest review,,,en,relevance,50,972135,100,medium,1,r1
+M-MA-R03-medium-p2,2026-12-01T21:42:48Z,MA-R03,A,rdr2,rdr2 honest review,,,en,relevance,50,972134,100,medium,2,r1
+M-MA-R03-long-p1,2026-12-01T21:42:49Z,MA-R03,A,rdr2,rdr2 honest review,,,en,relevance,50,477211,100,long,1,r1
+M-MA-R04-medium-p1,2026-12-01T21:42:49Z,MA-R04,A,rdr2,rdr2 first impressions,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-R04-medium-p2,2026-12-01T21:42:50Z,MA-R04,A,rdr2,rdr2 first impressions,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-R04-long-p1,2026-12-01T21:42:50Z,MA-R04,A,rdr2,rdr2 first impressions,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-R05-medium-p1,2026-12-01T21:42:50Z,MA-R05,A,rdr2,rdr2 gameplay,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-R05-medium-p2,2026-12-01T21:42:51Z,MA-R05,A,rdr2,rdr2 gameplay,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-R05-long-p1,2026-12-01T21:42:51Z,MA-R05,A,rdr2,rdr2 gameplay,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-R06-medium-p1,2026-12-01T21:42:52Z,MA-R06,A,rdr2,red dead redemption 2 walkthrough part 1,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-R06-medium-p2,2026-12-01T21:42:52Z,MA-R06,A,rdr2,red dead redemption 2 walkthrough part 1,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-R06-long-p1,2026-12-01T21:42:53Z,MA-R06,A,rdr2,red dead redemption 2 walkthrough part 1,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-R07-medium-p1,2026-12-01T21:42:54Z,MA-R07,A,rdr2,is rdr2 worth it,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-R07-medium-p2,2026-12-01T21:42:54Z,MA-R07,A,rdr2,is rdr2 worth it,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-R07-long-p1,2026-12-01T21:42:55Z,MA-R07,A,rdr2,is rdr2 worth it,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-R08-medium-p1,2026-12-01T21:42:56Z,MA-R08,A,rdr2,rdr2 story,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-R08-medium-p2,2026-12-01T21:42:56Z,MA-R08,A,rdr2,rdr2 story,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-R08-long-p1,2026-12-01T21:42:57Z,MA-R08,A,rdr2,rdr2 story,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-R09-medium-p1,2026-12-01T21:42:57Z,MA-R09,A,rdr2,rdr2 open world,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-R09-medium-p2,2026-12-01T21:42:58Z,MA-R09,A,rdr2,rdr2 open world,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-R09-long-p1,2026-12-01T21:42:58Z,MA-R09,A,rdr2,rdr2 open world,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-R10-medium-p1,2026-12-01T21:42:59Z,MA-R10,A,rdr2,rdr2 in 2025,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-R10-medium-p2,2026-12-01T21:42:59Z,MA-R10,A,rdr2,rdr2 in 2025,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-R10-long-p1,2026-12-01T21:42:59Z,MA-R10,A,rdr2,rdr2 in 2025,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-R11-medium-p1,2026-12-01T21:43:00Z,MA-R11,A,rdr2,red dead redemption 2 review,2018-10-01T00:00:00Z,2019-01-01T00:00:00Z,en,relevance,50,250651,100,medium,1,r1
+M-MA-R11-medium-p2,2026-12-01T21:43:01Z,MA-R11,A,rdr2,red dead redemption 2 review,2018-10-01T00:00:00Z,2019-01-01T00:00:00Z,en,relevance,50,250651,100,medium,2,r1
+M-MA-R11-long-p1,2026-12-01T21:43:01Z,MA-R11,A,rdr2,red dead redemption 2 review,2018-10-01T00:00:00Z,2019-01-01T00:00:00Z,en,relevance,50,131435,100,long,1,r1
+M-MA-R12-medium-p1,2026-12-01T21:43:02Z,MA-R12,A,rdr2,red dead redemption 2 gameplay,2018-10-01T00:00:00Z,2019-01-01T00:00:00Z,en,relevance,50,759631,100,medium,1,r1
+M-MA-R12-medium-p2,2026-12-01T21:43:02Z,MA-R12,A,rdr2,red dead redemption 2 gameplay,2018-10-01T00:00:00Z,2019-01-01T00:00:00Z,en,relevance,50,759631,100,medium,2,r1
+M-MA-V01-medium-p1,2026-12-01T22:01:59Z,MA-V01,A,gtav,gta 5 review,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-V01-medium-p2,2026-12-01T22:02:00Z,MA-V01,A,gtav,gta 5 review,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-V01-long-p1,2026-12-01T22:02:00Z,MA-V01,A,gtav,gta 5 review,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-V02-medium-p1,2026-12-01T22:02:01Z,MA-V02,A,gtav,gta v review,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-V02-medium-p2,2026-12-01T22:02:01Z,MA-V02,A,gtav,gta v review,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-V02-long-p1,2026-12-01T22:02:02Z,MA-V02,A,gtav,gta v review,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-V03-medium-p1,2026-12-01T22:02:02Z,MA-V03,A,gtav,grand theft auto v review,2013-09-01T00:00:00Z,2014-02-01T00:00:00Z,en,relevance,50,146973,100,medium,1,r1
+M-MA-V03-medium-p2,2026-12-01T22:02:03Z,MA-V03,A,gtav,grand theft auto v review,2013-09-01T00:00:00Z,2014-02-01T00:00:00Z,en,relevance,50,45421,100,medium,2,r1
+M-MA-V03-long-p1,2026-12-01T22:02:03Z,MA-V03,A,gtav,grand theft auto v review,2013-09-01T00:00:00Z,2014-02-01T00:00:00Z,en,relevance,50,24782,100,long,1,r1
+M-MA-V04-medium-p1,2026-12-01T22:02:04Z,MA-V04,A,gtav,gta 5 gameplay,2013-09-01T00:00:00Z,2014-02-01T00:00:00Z,en,relevance,50,446383,100,medium,1,r1
+M-MA-V04-medium-p2,2026-12-01T22:02:04Z,MA-V04,A,gtav,gta 5 gameplay,2013-09-01T00:00:00Z,2014-02-01T00:00:00Z,en,relevance,50,446385,100,medium,2,r1
+M-MA-V04-long-p1,2026-12-01T22:02:05Z,MA-V04,A,gtav,gta 5 gameplay,2013-09-01T00:00:00Z,2014-02-01T00:00:00Z,en,relevance,50,476597,100,long,1,r1
+M-MA-V05-medium-p1,2026-12-01T22:02:06Z,MA-V05,A,gtav,gta 5 first impressions,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-V05-medium-p2,2026-12-01T22:02:06Z,MA-V05,A,gtav,gta 5 first impressions,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-V05-long-p1,2026-12-01T22:02:08Z,MA-V05,A,gtav,gta 5 first impressions,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-V06-medium-p1,2026-12-01T22:02:08Z,MA-V06,A,gtav,gta 5 gameplay,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-V06-medium-p2,2026-12-01T22:02:09Z,MA-V06,A,gtav,gta 5 gameplay,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-V06-long-p1,2026-12-01T22:02:10Z,MA-V06,A,gtav,gta 5 gameplay,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-V07-medium-p1,2026-12-01T22:02:11Z,MA-V07,A,gtav,gta 5 walkthrough part 1,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-V07-medium-p2,2026-12-01T22:02:11Z,MA-V07,A,gtav,gta 5 walkthrough part 1,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-V07-long-p1,2026-12-01T22:02:12Z,MA-V07,A,gtav,gta 5 walkthrough part 1,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-V08-medium-p1,2026-12-01T22:02:12Z,MA-V08,A,gtav,is gta 5 worth it,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-V08-medium-p2,2026-12-01T22:02:13Z,MA-V08,A,gtav,is gta 5 worth it,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-V08-long-p1,2026-12-01T22:02:14Z,MA-V08,A,gtav,is gta 5 worth it,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-V09-medium-p1,2026-12-01T22:02:14Z,MA-V09,A,gtav,gta 5 story mode,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-V09-medium-p2,2026-12-01T22:02:15Z,MA-V09,A,gtav,gta 5 story mode,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-V09-long-p1,2026-12-01T22:02:16Z,MA-V09,A,gtav,gta 5 story mode,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-V10-medium-p1,2026-12-01T22:02:16Z,MA-V10,A,gtav,gta 5 open world,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-V10-medium-p2,2026-12-01T22:02:17Z,MA-V10,A,gtav,gta 5 open world,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-V10-long-p1,2026-12-01T22:02:18Z,MA-V10,A,gtav,gta 5 open world,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-V11-medium-p1,2026-12-01T22:02:18Z,MA-V11,A,gtav,gta 5 in 2025,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-V11-medium-p2,2026-12-01T22:02:19Z,MA-V11,A,gtav,gta 5 in 2025,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-V11-long-p1,2026-12-01T22:02:21Z,MA-V11,A,gtav,gta 5 in 2025,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-V12-medium-p1,2026-12-01T22:02:21Z,MA-V12,A,gtav,gta 5 pc review,2015-04-01T00:00:00Z,2015-09-01T00:00:00Z,en,relevance,50,71475,100,medium,1,r1
+M-MA-V12-medium-p2,2026-12-01T22:02:22Z,MA-V12,A,gtav,gta 5 pc review,2015-04-01T00:00:00Z,2015-09-01T00:00:00Z,en,relevance,50,71474,100,medium,2,r1
+M-MA-V12-long-p1,2026-12-01T22:02:22Z,MA-V12,A,gtav,gta 5 pc review,2015-04-01T00:00:00Z,2015-09-01T00:00:00Z,en,relevance,50,20820,100,long,1,r1
+M-MA-V13-medium-p1,2026-12-01T22:02:23Z,MA-V13,A,gtav,grand theft auto v,2013-09-01T00:00:00Z,2014-02-01T00:00:00Z,en,relevance,50,568985,100,medium,1,r1
+M-MA-V13-medium-p2,2026-12-01T22:02:24Z,MA-V13,A,gtav,grand theft auto v,2013-09-01T00:00:00Z,2014-02-01T00:00:00Z,en,relevance,50,568985,100,medium,2,r1
+M-MA-V13-long-p1,2026-12-01T22:02:25Z,MA-V13,A,gtav,grand theft auto v,2013-09-01T00:00:00Z,2014-02-01T00:00:00Z,en,relevance,50,966625,100,long,1,r1
+M-MA-V14-medium-p1,2026-12-01T22:02:25Z,MA-V14,A,gtav,gta 5 single player,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-V14-medium-p2,2026-12-01T22:02:26Z,MA-V14,A,gtav,gta 5 single player,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-V14-long-p1,2026-12-01T22:02:26Z,MA-V14,A,gtav,gta 5 single player,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-V15-medium-p1,2026-12-01T22:02:27Z,MA-V15,A,gtav,gta 5 missions,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-V15-medium-p2,2026-12-01T22:02:28Z,MA-V15,A,gtav,gta 5 missions,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-V15-long-p1,2026-12-01T22:02:28Z,MA-V15,A,gtav,gta 5 missions,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-V16-medium-p1,2026-12-01T22:02:29Z,MA-V16,A,gtav,gta 5 before you buy,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-V16-medium-p2,2026-12-01T22:02:30Z,MA-V16,A,gtav,gta 5 before you buy,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-V16-long-p1,2026-12-01T22:02:30Z,MA-V16,A,gtav,gta 5 before you buy,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-V01-medium-p1,2026-12-01T22:02:31Z,MB-V01,B,gtav,gta 5 pacing,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-V01-medium-p2,2026-12-01T22:02:31Z,MB-V01,B,gtav,gta 5 pacing,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-V01-long-p1,2026-12-01T22:02:32Z,MB-V01,B,gtav,gta 5 pacing,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-V02-medium-p1,2026-12-01T22:02:32Z,MB-V02,B,gtav,gta 5 too fast,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-V02-medium-p2,2026-12-01T22:02:33Z,MB-V02,B,gtav,gta 5 too fast,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-V02-long-p1,2026-12-01T22:02:33Z,MB-V02,B,gtav,gta 5 too fast,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-V03-medium-p1,2026-12-01T22:02:34Z,MB-V03,B,gtav,gta 5 slow,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-V03-medium-p2,2026-12-01T22:02:34Z,MB-V03,B,gtav,gta 5 slow,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-V03-long-p1,2026-12-01T22:02:35Z,MB-V03,B,gtav,gta 5 slow,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-V04-medium-p1,2026-12-01T22:02:35Z,MB-V04,B,gtav,gta 5 realism,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-V04-medium-p2,2026-12-01T22:02:36Z,MB-V04,B,gtav,gta 5 realism,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-V04-long-p1,2026-12-01T22:02:36Z,MB-V04,B,gtav,gta 5 realism,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-V05-medium-p1,2026-12-01T22:02:37Z,MB-V05,B,gtav,gta 5 boring,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-V05-medium-p2,2026-12-01T22:02:37Z,MB-V05,B,gtav,gta 5 boring,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-V05-long-p1,2026-12-01T22:02:38Z,MB-V05,B,gtav,gta 5 boring,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-V06-medium-p1,2026-12-01T22:02:38Z,MB-V06,B,gtav,gta 5 repetitive,,,en,relevance,50,253465,100,medium,1,r1
+M-MB-V06-medium-p2,2026-12-01T22:02:38Z,MB-V06,B,gtav,gta 5 repetitive,,,en,relevance,50,253466,100,medium,2,r1
+M-MB-V06-long-p1,2026-12-01T22:02:39Z,MB-V06,B,gtav,gta 5 repetitive,,,en,relevance,50,186304,100,long,1,r1
+M-MB-V07-medium-p1,2026-12-01T22:02:40Z,MB-V07,B,gtav,gta 5 driving around,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-V07-medium-p2,2026-12-01T22:02:40Z,MB-V07,B,gtav,gta 5 driving around,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-V07-long-p1,2026-12-01T22:02:41Z,MB-V07,B,gtav,gta 5 driving around,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-V08-medium-p1,2026-12-01T22:02:41Z,MB-V08,B,gtav,gta 5 cruising,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-V08-medium-p2,2026-12-01T22:02:42Z,MB-V08,B,gtav,gta 5 cruising,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-V08-long-p1,2026-12-01T22:02:42Z,MB-V08,B,gtav,gta 5 cruising,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-V09-medium-p1,2026-12-01T22:02:43Z,MB-V09,B,gtav,gta 5 relaxing,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-V09-medium-p2,2026-12-01T22:02:43Z,MB-V09,B,gtav,gta 5 relaxing,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-V09-long-p1,2026-12-01T22:02:43Z,MB-V09,B,gtav,gta 5 relaxing,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-V10-medium-p1,2026-12-01T22:02:44Z,MB-V10,B,gtav,gta 5 immersion,,,en,relevance,50,974590,100,medium,1,r1
+M-MB-V10-medium-p2,2026-12-01T22:02:44Z,MB-V10,B,gtav,gta 5 immersion,,,en,relevance,50,960837,100,medium,2,r1
+M-MB-V10-long-p1,2026-12-01T22:02:45Z,MB-V10,B,gtav,gta 5 immersion,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-V11-medium-p1,2026-12-01T22:02:45Z,MB-V11,B,gtav,gta 5 roleplay slow,,,en,relevance,50,589886,100,medium,1,r1
+M-MB-V11-medium-p2,2026-12-01T22:02:46Z,MB-V11,B,gtav,gta 5 roleplay slow,,,en,relevance,50,589886,100,medium,2,r1
+M-MB-V11-long-p1,2026-12-01T22:02:47Z,MB-V11,B,gtav,gta 5 roleplay slow,,,en,relevance,50,731281,100,long,1,r1
+M-MB-V12-medium-p1,2026-12-01T22:02:48Z,MB-V12,B,gtav,gta 5 problems,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-V12-medium-p2,2026-12-01T22:02:48Z,MB-V12,B,gtav,gta 5 problems,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-V12-long-p1,2026-12-01T22:02:49Z,MB-V12,B,gtav,gta 5 problems,,,en,relevance,50,1000000,100,long,1,r1
+M-MB-V13-medium-p1,2026-12-01T22:02:49Z,MB-V13,B,gtav,gta 5 overrated,,,en,relevance,50,860981,100,medium,1,r1
+M-MB-V13-medium-p2,2026-12-01T22:02:50Z,MB-V13,B,gtav,gta 5 overrated,,,en,relevance,50,860982,100,medium,2,r1
+M-MB-V13-long-p1,2026-12-01T22:02:50Z,MB-V13,B,gtav,gta 5 overrated,,,en,relevance,50,924790,100,long,1,r1
+M-MB-V14-medium-p1,2026-12-01T22:02:51Z,MB-V14,B,gtav,gta 5 vs rdr2 pacing,,,en,relevance,50,63162,100,medium,1,r1
+M-MB-V14-medium-p2,2026-12-01T22:02:52Z,MB-V14,B,gtav,gta 5 vs rdr2 pacing,,,en,relevance,50,63161,100,medium,2,r1
+M-MB-V14-long-p1,2026-12-01T22:02:52Z,MB-V14,B,gtav,gta 5 vs rdr2 pacing,,,en,relevance,50,24414,100,long,1,r1
+M-MA-C01-medium-p1,2026-12-01T22:02:52Z,MA-C01,A,both,gta 5 vs rdr2,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-C01-medium-p2,2026-12-01T22:02:53Z,MA-C01,A,both,gta 5 vs rdr2,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-C01-long-p1,2026-12-01T22:02:53Z,MA-C01,A,both,gta 5 vs rdr2,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-C02-medium-p1,2026-12-01T22:02:54Z,MA-C02,A,both,rdr2 vs gta 5,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-C02-medium-p2,2026-12-01T22:02:54Z,MA-C02,A,both,rdr2 vs gta 5,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-C02-long-p1,2026-12-01T22:02:55Z,MA-C02,A,both,rdr2 vs gta 5,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-C03-medium-p1,2026-12-01T22:02:55Z,MA-C03,A,both,red dead redemption 2 vs grand theft auto v,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-C03-medium-p2,2026-12-01T22:02:56Z,MA-C03,A,both,red dead redemption 2 vs grand theft auto v,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-C03-long-p1,2026-12-01T22:02:59Z,MA-C03,A,both,red dead redemption 2 vs grand theft auto v,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-C04-medium-p1,2026-12-01T22:02:59Z,MA-C04,A,both,gta 5 or rdr2 which is better,,,en,relevance,50,1000000,100,medium,1,r1
+M-MA-C04-medium-p2,2026-12-01T22:03:00Z,MA-C04,A,both,gta 5 or rdr2 which is better,,,en,relevance,50,1000000,100,medium,2,r1
+M-MA-C04-long-p1,2026-12-01T22:03:00Z,MA-C04,A,both,gta 5 or rdr2 which is better,,,en,relevance,50,1000000,100,long,1,r1
+M-MA-R12-long-p1,2026-12-01T22:03:02Z,MA-R12,A,rdr2,red dead redemption 2 gameplay,2018-10-01T00:00:00Z,2019-01-01T00:00:00Z,en,relevance,50,728061,100,long,1,r1
+M-MA-R13-medium-p1,2026-12-01T22:03:03Z,MA-R13,A,rdr2,red dead redemption 2 impressions,2018-10-01T00:00:00Z,2019-01-01T00:00:00Z,en,relevance,50,12739,100,medium,1,r1
+M-MA-R13-medium-p2,2026-12-01T22:03:03Z,MA-R13,A,rdr2,red dead redemption 2 impressions,2018-10-01T00:00:00Z,2019-01-01T00:00:00Z,en,relevance,50,12739,100,medium,2,r1
+M-MA-R13-long-p1,2026-12-01T22:03:04Z,MA-R13,A,rdr2,red dead redemption 2 impressions,2018-10-01T00:00:00Z,2019-01-01T00:00:00Z,en,relevance,50,11417,100,long,1,r1
+M-MA-R14-medium-p1,2026-12-01T22:03:04Z,MA-R14,A,rdr2,red dead redemption 2,2018-10-20T00:00:00Z,2019-01-01T00:00:00Z,en,relevance,50,838024,100,medium,1,r1
+M-MA-R14-medium-p2,2026-12-01T22:03:07Z,MA-R14,A,rdr2,red dead redemption 2,2018-10-20T00:00:00Z,2019-01-01T00:00:00Z,en,relevance,50,838024,100,medium,2,r1
+M-MA-R14-long-p1,2026-12-01T22:03:08Z,MA-R14,A,rdr2,red dead redemption 2,2018-10-20T00:00:00Z,2019-01-01T00:00:00Z,en,relevance,50,764160,100,long,1,r1
+M-MA-R15-medium-p1,2026-12-01T22:03:08Z,MA-R15,A,rdr2,red dead redemption 2 pc,2019-11-01T00:00:00Z,2020-01-01T00:00:00Z,en,relevance,50,431669,100,medium,1,r1
+M-MA-R15-medium-p2,2026-12-01T22:03:09Z,MA-R15,A,rdr2,red dead redemption 2 pc,2019-11-01T00:00:00Z,2020-01-01T00:00:00Z,en,relevance,50,431758,100,medium,2,r1
+M-MA-R15-long-p1,2026-12-01T22:03:09Z,MA-R15,A,rdr2,red dead redemption 2 pc,2019-11-01T00:00:00Z,2020-01-01T00:00:00Z,en,relevance,50,255368,100,long,1,r1
+M-MA-R16-medium-p1,2026-12-01T22:03:10Z,MA-R16,A,rdr2,red dead redemption 2,2023-01-01T00:00:00Z,2026-11-19T00:00:00Z,en,relevance,50,1000000,100,medium,1,r1
+M-MA-R16-medium-p2,2026-12-01T22:03:10Z,MA-R16,A,rdr2,red dead redemption 2,2023-01-01T00:00:00Z,2026-11-19T00:00:00Z,en,relevance,50,1000000,100,medium,2,r1
+M-MA-R16-long-p1,2026-12-01T22:03:11Z,MA-R16,A,rdr2,red dead redemption 2,2023-01-01T00:00:00Z,2026-11-19T00:00:00Z,en,relevance,50,1000000,100,long,1,r1
+M-MB-R01-medium-p1,2026-12-01T22:03:21Z,MB-R01,B,rdr2,rdr2 slow,,,en,relevance,50,1000000,100,medium,1,r1
+M-MB-R01-medium-p2,2026-12-01T22:03:21Z,MB-R01,B,rdr2,rdr2 slow,,,en,relevance,50,1000000,100,medium,2,r1
+M-MB-R01-long-p1,2026-12-01T22:03:40Z,MB-R01,B,rdr2,rdr2 slow,,,en,relevance,50,1000000,100,long,1,r1

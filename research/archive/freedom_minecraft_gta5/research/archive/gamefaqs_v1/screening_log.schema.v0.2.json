@@ -1,0 +1,61 @@
+{
+  "name": "screening_log",
+  "version": "0.2",
+  "description": "One row per screened candidate thread/topic (protocol 3.3 steps 4-5). Platform-neutral since v0.2 (decision D-017); v0.1 (Reddit) is archived in research/archive/reddit/. File: research/screening_log.csv.",
+  "format": "CSV, UTF-8, header row required. screened_utc is ISO 8601 UTC with trailing Z; thread dates are YYYY-MM-DD as displayed on the site. Criterion lists are '|'-separated.",
+  "criteria": {
+    "inclusion": {
+      "I1": "Discusses freedom, agency, game constraints, creativity, or user-created content.",
+      "I2": "Contains relevant player experiences, evaluations, or disagreements.",
+      "I3": "Identifiable as Minecraft or a specific GTA V environment.",
+      "I4": "Falls within the selected sampling period.",
+      "I5": "Accessible through permitted collection methods."
+    },
+    "exclusion": {
+      "E1": "Unrelated to the research questions.",
+      "E2": "Only technical troubleshooting without relevant discussion of freedom or creation.",
+      "E3": "Duplicate or cross-posted version of previously included material.",
+      "E4": "Advertisement, spam, or deleted content without usable context.",
+      "E5": "Cannot be accessed under the applicable platform or community rules."
+    }
+  },
+  "discussion_relevance": {
+    "direct": "The topic as a whole is about freedom, constraints, creation, or self-directed play.",
+    "substantive": "The topic is about something else, but at least one exchange between posters engages these issues in more than a passing remark.",
+    "incidental": "Only passing mentions; no discussion develops.",
+    "none": "Nothing relevant to the RQs."
+  },
+  "fields": [
+    {"name": "screening_id", "type": "id", "required": true, "unique": true, "description": "e.g. X0001"},
+    {"name": "search_id", "type": "id", "required": true, "references": "search_log.search_id"},
+    {"name": "source_platform", "type": "enum", "required": true, "allowed": ["gamefaqs", "reddit"], "description": "Must match the platform of the referenced search."},
+    {"name": "candidate_thread_id", "type": "id", "required": true, "description": "Platform topic/thread id (GameFAQs: the number after the board in the topic URL)."},
+    {"name": "game", "type": "enum", "required": true, "allowed": ["Minecraft", "GTA V"]},
+    {"name": "environment", "type": "enum", "required": true, "allowed": ["Minecraft", "GTA V single-player", "GTA Online", "FiveM", "GTA V mixed", "unclear"], "description": "Environment the discussion is about, judged from content, not from the board it sits on. 'GTA V mixed' = the topic substantively covers more than one GTA V environment."},
+    {"name": "edition", "type": "enum", "required": false, "allowed": ["Java", "Bedrock", "Legacy Console", "mixed", "unclear", "not_applicable"], "description": "Minecraft edition discussed. not_applicable for GTA V."},
+    {"name": "community", "type": "string", "required": true, "description": "Board or community name as shown on the site."},
+    {"name": "community_id", "type": "id", "required": false},
+    {"name": "thread_date", "type": "date", "required": true, "description": "Date of the first post, YYYY-MM-DD as displayed on the site."},
+    {"name": "last_post_date", "type": "date", "required": false},
+    {"name": "post_count", "type": "integer", "required": false, "minimum": 0},
+    {"name": "screened_utc", "type": "datetime_utc", "required": true},
+    {"name": "screener", "type": "string", "required": true, "description": "Team member initials."},
+    {"name": "sample_phase", "type": "enum", "required": true, "allowed": ["pilot", "main"]},
+    {"name": "theme_stratum", "type": "enum", "required": false, "allowed": ["freedom_and_constraints", "creative_agency", "player_defined_play"]},
+    {"name": "discussion_relevance", "type": "enum", "required": true, "allowed": ["direct", "substantive", "incidental", "none"]},
+    {"name": "relevance_note", "type": "string", "required": false, "description": "One line on why, in the screener's own words. No copied post text."},
+    {"name": "decision", "type": "enum", "required": true, "allowed": ["include", "exclude", "defer"]},
+    {"name": "inclusion_criteria_met", "type": "criteria_list", "required": false, "allowed_prefix": "I"},
+    {"name": "exclusion_reasons", "type": "criteria_list", "required": false, "allowed_prefix": "E"},
+    {"name": "duplicate_of", "type": "id", "required": false, "description": "candidate_thread_id of the earlier copy when E3 applies."},
+    {"name": "notes", "type": "string", "required": false}
+  ],
+  "row_rules": [
+    "source_platform must match the referenced search_log row.",
+    "decision=include requires all of I1-I5, no exclusion reasons, a theme_stratum, a specific environment (not 'unclear'), and discussion_relevance direct or substantive.",
+    "decision=include with thread_date outside Oct 2023-Oct 2026 gives a warning (criterion I4).",
+    "decision=exclude requires at least one exclusion reason.",
+    "E3 requires duplicate_of.",
+    "A candidate_thread_id may be included at most once."
+  ]
+}

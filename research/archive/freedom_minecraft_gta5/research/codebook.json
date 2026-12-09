@@ -1,0 +1,120 @@
+{
+  "codebook_version": "0.1",
+  "status": "preliminary",
+  "frozen": false,
+  "source": "research/protocol.md section 4 (Preliminary Codebook), protocol v0.1",
+  "notes": [
+    "Machine-readable mirror of research/codebook.md. Keep both in sync; record every change in research/decisions.md.",
+    "Multiple codes may apply to one comment (protocol section 4).",
+    "Token format used in human_codes / agent_suggested_codes: code id (e.g. C1), subcategory (e.g. C3.mechanical) or value (e.g. C6.positive), separated by '|'.",
+    "single_value=true means at most one value of that dimension per comment. This is a provisional repository decision (see decisions.md D-005), pending researcher review.",
+    "Inductive codes found during pilot reading must be registered in inductive_codes before they can be used; the validator rejects unregistered codes."
+  ],
+  "codes": [
+    {
+      "id": "C1",
+      "label": "Freedom of Action",
+      "kind": "category",
+      "definition": "Freedom to move, explore, interact, or choose actions within an existing world.",
+      "relevant_topics": ["Open-world exploration", "Driving and interaction", "Mission choices", "Activities available to players"],
+      "subcategories": [],
+      "operational_definition": null,
+      "examples": []
+    },
+    {
+      "id": "C2",
+      "label": "Freedom of Transformation",
+      "kind": "category",
+      "definition": "Freedom to construct, modify, or alter the world, its content, or its rules.",
+      "relevant_topics": ["Minecraft building and terrain alteration", "World editing", "GTA Creator and custom maps", "Mods and custom environments"],
+      "subcategories": [],
+      "operational_definition": null,
+      "examples": []
+    },
+    {
+      "id": "C3",
+      "label": "Constraints",
+      "kind": "category",
+      "definition": "References to rules, mechanics, design decisions, or technical limitations that restrict player action.",
+      "relevant_topics": [],
+      "subcategories": [
+        {"id": "C3.mechanical", "label": "Mechanical constraints"},
+        {"id": "C3.technical", "label": "Technical constraints"},
+        {"id": "C3.narrative", "label": "Narrative constraints"},
+        {"id": "C3.community_rules", "label": "Community/server rules"},
+        {"id": "C3.resource", "label": "Resource constraints"}
+      ],
+      "operational_definition": null,
+      "examples": []
+    },
+    {
+      "id": "C4",
+      "label": "Creative Appropriation",
+      "kind": "category",
+      "definition": "Player practices that reinterpret or extend the game's intended functions.",
+      "relevant_topics": ["Unconventional uses of mechanics", "Modding", "Custom challenges", "Emergent forms of play", "Repurposing existing spaces"],
+      "subcategories": [],
+      "operational_definition": null,
+      "examples": []
+    },
+    {
+      "id": "C5",
+      "label": "Player Authorship",
+      "kind": "category",
+      "definition": "Discussions about players' ability or authority to create, control, or redefine game experiences.",
+      "relevant_topics": ["Players as builders or creators", "Control over servers or worlds", "Ownership of player-created experiences", "Developer versus player authority"],
+      "subcategories": [],
+      "operational_definition": null,
+      "examples": []
+    },
+    {
+      "id": "C6",
+      "label": "Evaluation of Freedom",
+      "kind": "dimension",
+      "single_value": true,
+      "definition": "Positive, negative, or ambivalent judgments concerning freedom or constraints.",
+      "values": [
+        {"id": "C6.positive", "label": "Positive"},
+        {"id": "C6.negative", "label": "Negative"},
+        {"id": "C6.mixed", "label": "Mixed/ambivalent"},
+        {"id": "C6.neutral", "label": "Neutral/descriptive"},
+        {"id": "C6.unclear", "label": "Unclear"}
+      ],
+      "operational_definition": null,
+      "examples": []
+    },
+    {
+      "id": "C7",
+      "label": "Role of Constraints",
+      "kind": "dimension",
+      "single_value": true,
+      "definition": "Whether constraints are framed as limiting or enabling meaningful play.",
+      "values": [
+        {"id": "C7.obstacle", "label": "Constraint as obstacle"},
+        {"id": "C7.resource", "label": "Constraint as creative resource"},
+        {"id": "C7.both", "label": "Both"},
+        {"id": "C7.not_applicable", "label": "Not applicable"}
+      ],
+      "operational_definition": null,
+      "examples": []
+    },
+    {
+      "id": "C8",
+      "label": "Temporal Orientation",
+      "kind": "dimension",
+      "single_value": true,
+      "definition": "The time frame referenced by the discussion.",
+      "coding_note": "Historical orientation is not evidence that the author's claim about the past is accurate.",
+      "values": [
+        {"id": "C8.past", "label": "Past"},
+        {"id": "C8.present", "label": "Present"},
+        {"id": "C8.future", "label": "Future"},
+        {"id": "C8.multiple", "label": "Multiple"},
+        {"id": "C8.unclear", "label": "Unclear"}
+      ],
+      "operational_definition": null,
+      "examples": []
+    }
+  ],
+  "inductive_codes": []
+}

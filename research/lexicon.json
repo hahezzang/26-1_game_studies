@@ -1,0 +1,82 @@
+{
+  "version": "0.1-draft",
+  "source": "search_strategy.md section 3",
+  "flags": "case-insensitive",
+  "core": [
+    "\\bslow(er|est|ly|ness|s|ed|ing)?\\b",
+    "\\bslo{2,}w\\b"
+  ],
+  "extended": {
+    "pace": [
+      "\\bpac(e|ing|ed)\\b",
+      "\\bsluggish\\b",
+      "\\bmolasses\\b",
+      "\\bdrag(s|ged|ging)?\\b",
+      "takes forever",
+      "\\bso long\\b"
+    ],
+    "burden": [
+      "\\btedious\\b",
+      "\\bchores?\\b",
+      "\\bgrind(y|ing)?\\b",
+      "\\bboring\\b",
+      "\\bpadding\\b",
+      "\\bfiller\\b",
+      "\\bbusywork\\b"
+    ],
+    "handling": [
+      "\\bclunky\\b",
+      "\\bheavy\\b",
+      "\\bweight(y)?\\b",
+      "\\bfloaty\\b",
+      "\\bunresponsive\\b",
+      "input (lag|delay)"
+    ],
+    "travel": [
+      "fast travel",
+      "walking speed",
+      "walk(ing)? in camp",
+      "horse whistle",
+      "rid(e|ing) everywhere"
+    ],
+    "realism": [
+      "\\brealism\\b",
+      "\\brealistic\\b",
+      "too real\\b",
+      "\\bsimulator\\b"
+    ],
+    "acceptance": [
+      "\\bimmersi(ve|on)\\b",
+      "\\brelaxing\\b",
+      "\\bchill\\b",
+      "take my time",
+      "slow burn",
+      "\\bsavou?r"
+    ],
+    "performance": [
+      "\\b30 ?fps\\b",
+      "frame ?rate",
+      "input latency"
+    ]
+  },
+  "exclude": [
+    "slowed ?\\+ ?reverb",
+    "slow[- ]?mo(tion)?",
+    "slow (internet|download|upload|servers?|wifi|connection)",
+    "slow (song|day at work)",
+    "\\b(internet|wifi|connection|download|upload|servers?|ping)\\b( (is|are|was|so|too|really|very|being))* slow"
+  ],
+  "route": {
+    "performance": [
+      "runs? slow",
+      "slow on my (pc|ps4|ps5|xbox)"
+    ],
+    "dead_eye": [
+      "dead ?eye"
+    ],
+    "meme": [
+      "arthur slowly",
+      "i have a plan"
+    ]
+  }
+}

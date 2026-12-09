@@ -1,0 +1,98 @@
+query_id,frame,game,query,published_after,published_before,note
+MA-G01,A,gta6,gta 6 review,,,
+MA-G02,A,gta6,gta vi review,,,
+MA-G03,A,gta6,gta 6 honest review,,,
+MA-G04,A,gta6,gta 6 first impressions,,,
+MA-G05,A,gta6,gta 6 impressions after hours,,,
+MA-G06,A,gta6,gta 6 gameplay,,,
+MA-G07,A,gta6,gta 6 walkthrough part 1,,,
+MA-G08,A,gta6,is gta 6 worth it,,,
+MA-G09,A,gta6,gta 6 before you buy,,,
+MA-G10,A,gta6,gta 6 story,,,
+MA-G11,A,gta6,gta 6 open world,,,
+MA-G12,A,gta6,gta 6 things you need to know,,,
+MA-G13,A,gta6,gta 6 trailer reaction,2023-12-01T00:00:00Z,2026-10-29T00:00:00Z,W4a pre-interview
+MA-G14,A,gta6,gta 6 gameplay analysis,2023-12-01T00:00:00Z,2026-10-29T00:00:00Z,W4a pre-interview
+MA-G15,A,gta6,gta 6,2026-10-29T00:00:00Z,2026-11-19T00:00:00Z,W4b post-interview pre-release
+MA-G16,A,gta6,grand theft auto vi,2026-11-19T00:00:00Z,,W5 launch
+MA-R01,A,rdr2,red dead redemption 2 review,,,
+MA-R02,A,rdr2,rdr2 review,,,
+MA-R03,A,rdr2,rdr2 honest review,,,
+MA-R04,A,rdr2,rdr2 first impressions,,,
+MA-R05,A,rdr2,rdr2 gameplay,,,
+MA-R06,A,rdr2,red dead redemption 2 walkthrough part 1,,,
+MA-R07,A,rdr2,is rdr2 worth it,,,
+MA-R08,A,rdr2,rdr2 story,,,
+MA-R09,A,rdr2,rdr2 open world,,,
+MA-R10,A,rdr2,rdr2 in 2025,,,W3
+MA-R11,A,rdr2,red dead redemption 2 review,2018-10-01T00:00:00Z,2019-01-01T00:00:00Z,W1
+MA-R12,A,rdr2,red dead redemption 2 gameplay,2018-10-01T00:00:00Z,2019-01-01T00:00:00Z,W1
+MA-R13,A,rdr2,red dead redemption 2 impressions,2018-10-01T00:00:00Z,2019-01-01T00:00:00Z,W1
+MA-R14,A,rdr2,red dead redemption 2,2018-10-20T00:00:00Z,2019-01-01T00:00:00Z,W1
+MA-R15,A,rdr2,red dead redemption 2 pc,2019-11-01T00:00:00Z,2020-01-01T00:00:00Z,W2
+MA-R16,A,rdr2,red dead redemption 2,2023-01-01T00:00:00Z,2026-11-19T00:00:00Z,W3
+MA-B01,A,both,rdr2 vs gta 6,,,comparison
+MA-B02,A,both,gta 6 vs red dead redemption 2,,,comparison
+MA-B03,A,both,gta 6 compared to rdr2,,,comparison
+MB-G01,B,gta6,gta 6 slow,,,
+MB-G02,B,gta6,gta 6 pacing,,,
+MB-G03,B,gta6,gta 6 slow start,,,
+MB-G04,B,gta6,gta 6 too realistic,,,
+MB-G05,B,gta6,gta 6 realism,,,
+MB-G06,B,gta6,gta 6 boring,,,
+MB-G07,B,gta6,gta 6 tedious,,,
+MB-G08,B,gta6,gta 6 animations,,,
+MB-G09,B,gta6,gta 6 problems,,,
+MB-G10,B,gta6,gta 6 disappointing,,,
+MB-G11,B,gta6,gta 6 scooter bros,,,
+MB-G12,B,gta6,gta 6 slower than gta 5,,,event
+MB-G13,B,gta6,gta 6 critical review,,,
+MB-G14,B,gta6,gta 6 walking simulator,,,
+MB-R01,B,rdr2,rdr2 slow,,,
+MB-R02,B,rdr2,rdr2 pacing,,,
+MB-R03,B,rdr2,rdr2 slow start,,,
+MB-R04,B,rdr2,rdr2 too realistic,,,
+MB-R05,B,rdr2,rdr2 realism,,,
+MB-R06,B,rdr2,rdr2 boring,,,
+MB-R07,B,rdr2,rdr2 tedious,,,
+MB-R08,B,rdr2,rdr2 animations,,,
+MB-R09,B,rdr2,rdr2 problems,,,
+MB-R10,B,rdr2,rdr2 overrated,,,
+MB-R11,B,rdr2,rdr2 faster animations mod,,,mod practice
+MB-R12,B,rdr2,rdr2 fast travel,,,
+MB-R13,B,rdr2,rdr2 critical review,,,
+MB-R14,B,rdr2,rdr2 walking simulator,,,
+MA-V01,A,gtav,gta 5 review,,,
+MA-V02,A,gtav,gta v review,,,
+MA-V03,A,gtav,grand theft auto v review,2013-09-01T00:00:00Z,2014-02-01T00:00:00Z,V1 launch
+MA-V04,A,gtav,gta 5 gameplay,2013-09-01T00:00:00Z,2014-02-01T00:00:00Z,V1 launch
+MA-V05,A,gtav,gta 5 first impressions,,,
+MA-V06,A,gtav,gta 5 gameplay,,,
+MA-V07,A,gtav,gta 5 walkthrough part 1,,,
+MA-V08,A,gtav,is gta 5 worth it,,,
+MA-V09,A,gtav,gta 5 story mode,,,
+MA-V10,A,gtav,gta 5 open world,,,
+MA-V11,A,gtav,gta 5 in 2025,,,V3 retrospective
+MA-V12,A,gtav,gta 5 pc review,2015-04-01T00:00:00Z,2015-09-01T00:00:00Z,V2 PC launch
+MA-V13,A,gtav,grand theft auto v,2013-09-01T00:00:00Z,2014-02-01T00:00:00Z,V1 launch
+MA-V14,A,gtav,gta 5 single player,,,
+MA-V15,A,gtav,gta 5 missions,,,
+MA-V16,A,gtav,gta 5 before you buy,,,
+MB-V01,B,gtav,gta 5 pacing,,,
+MB-V02,B,gtav,gta 5 too fast,,,
+MB-V03,B,gtav,gta 5 slow,,,
+MB-V04,B,gtav,gta 5 realism,,,
+MB-V05,B,gtav,gta 5 boring,,,
+MB-V06,B,gtav,gta 5 repetitive,,,
+MB-V07,B,gtav,gta 5 driving around,,,
+MB-V08,B,gtav,gta 5 cruising,,,
+MB-V09,B,gtav,gta 5 relaxing,,,
+MB-V10,B,gtav,gta 5 immersion,,,
+MB-V11,B,gtav,gta 5 roleplay slow,,,
+MB-V12,B,gtav,gta 5 problems,,,
+MB-V13,B,gtav,gta 5 overrated,,,
+MB-V14,B,gtav,gta 5 vs rdr2 pacing,,,
+MA-C01,A,both,gta 5 vs rdr2,,,comparison
+MA-C02,A,both,rdr2 vs gta 5,,,comparison
+MA-C03,A,both,red dead redemption 2 vs grand theft auto v,,,comparison
+MA-C04,A,both,gta 5 or rdr2 which is better,,,comparison

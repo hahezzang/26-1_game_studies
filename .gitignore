@@ -1,0 +1,31 @@
+# Protocol section 6: raw and identifying data must not be committed.
+# All data folders are ignored by default (decisions.md D-003); only .gitkeep is tracked.
+data/raw/*
+data/processed/*
+data/coded/*
+data/private/*
+data/rp/
+data/vif/
+!data/*/.gitkeep
+
+# Restricted or identifying files anywhere in the repository
+*.private.*
+*_pseudonym_map*
+*credentials*
+*.env
+.env
+praw.ini
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.DS_Store
+*api_key*
+.venv-ytdlp/
+outputs/share/*.zip

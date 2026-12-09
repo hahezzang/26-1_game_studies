@@ -1,0 +1,322 @@
+{
+  "name": "screening_log",
+  "version": "0.4",
+  "description": "One row per screened candidate thread (protocol 3.3 steps 4-5). v0.4 (D-027): source_platform adds resetera and neogaf; added dimensions (multi), thread_type, reply_context, date_verification, bias_note. All v0.3 rows remain valid. Earlier versions in research/archive/. File: research/screening_log.csv.",
+  "format": "CSV, UTF-8, header row required. screened_utc is ISO 8601 UTC with trailing Z; thread dates are YYYY-MM-DD as displayed on the site. Criterion lists are '|'-separated.",
+  "criteria": {
+    "inclusion": {
+      "I1": "Discusses freedom, agency, game constraints, creativity, or user-created content.",
+      "I2": "Contains relevant player experiences, evaluations, or disagreements.",
+      "I3": "Identifiable as Minecraft or a specific GTA V environment.",
+      "I4": "Falls within the selected sampling period.",
+      "I5": "Accessible through permitted collection methods."
+    },
+    "exclusion": {
+      "E1": "Unrelated to the research questions.",
+      "E2": "Only technical troubleshooting without relevant discussion of freedom or creation.",
+      "E3": "Duplicate or cross-posted version of previously included material.",
+      "E4": "Advertisement, spam, or deleted content without usable context.",
+      "E5": "Cannot be accessed under the applicable platform or community rules."
+    },
+    "signals": {
+      "S1": "Personal experiences of game possibilities or restrictions.",
+      "S2": "Evaluations of game mechanics and design constraints.",
+      "S3": "Discussion of desired features.",
+      "S4": "Experiences with modding or customization.",
+      "S5": "Arguments about player creativity or control.",
+      "S6": "Disagreement about intended versus player-created forms of play."
+    }
+  },
+  "discussion_relevance": {
+    "direct": "The topic as a whole is about freedom, constraints, creation, or self-directed play.",
+    "substantive": "The topic is about something else, but at least one exchange between posters engages these issues in more than a passing remark.",
+    "incidental": "Only passing mentions; no discussion develops.",
+    "none": "Nothing relevant to the RQs."
+  },
+  "fields": [
+    {
+      "name": "screening_id",
+      "type": "id",
+      "required": true,
+      "unique": true,
+      "description": "e.g. X0001"
+    },
+    {
+      "name": "search_id",
+      "type": "id",
+      "required": true,
+      "references": "search_log.search_id"
+    },
+    {
+      "name": "source_platform",
+      "type": "enum",
+      "required": true,
+      "allowed": [
+        "gamefaqs",
+        "reddit",
+        "resetera",
+        "neogaf"
+      ],
+      "description": "Must match the platform of the referenced search."
+    },
+    {
+      "name": "candidate_thread_id",
+      "type": "id",
+      "required": true,
+      "description": "Platform topic/thread id (GameFAQs: the number after the board in the topic URL)."
+    },
+    {
+      "name": "game",
+      "type": "enum",
+      "required": true,
+      "allowed": [
+        "Minecraft",
+        "GTA V"
+      ]
+    },
+    {
+      "name": "environment",
+      "type": "enum",
+      "required": true,
+      "allowed": [
+        "Minecraft",
+        "GTA V single-player",
+        "GTA Online",
+        "FiveM",
+        "GTA V mixed",
+        "unclear"
+      ],
+      "description": "Environment the discussion is about, judged from content, not from the board it sits on. 'GTA V mixed' = the topic substantively covers more than one GTA V environment."
+    },
+    {
+      "name": "edition",
+      "type": "enum",
+      "required": false,
+      "allowed": [
+        "Java",
+        "Bedrock",
+        "Legacy Console",
+        "mixed",
+        "unclear",
+        "not_applicable"
+      ],
+      "description": "Minecraft edition discussed. not_applicable for GTA V."
+    },
+    {
+      "name": "community",
+      "type": "string",
+      "required": true,
+      "description": "Board, subreddit or forum section as shown on the site."
+    },
+    {
+      "name": "community_id",
+      "type": "id",
+      "required": false
+    },
+    {
+      "name": "thread_date",
+      "type": "date",
+      "required": true,
+      "description": "Date of the first post, YYYY-MM-DD as displayed on the site."
+    },
+    {
+      "name": "last_post_date",
+      "type": "date",
+      "required": false
+    },
+    {
+      "name": "post_count",
+      "type": "integer",
+      "required": false,
+      "minimum": 0
+    },
+    {
+      "name": "reply_context",
+      "type": "enum",
+      "required": false,
+      "allowed": [
+        "multi_party_exchange",
+        "few_replies",
+        "op_only",
+        "unverified"
+      ],
+      "description": "Whether replies give context: an exchange between several posters, a few replies, the opening post only, or not yet checked."
+    },
+    {
+      "name": "date_verification",
+      "type": "enum",
+      "required": false,
+      "allowed": [
+        "verified_on_page",
+        "estimated_from_id",
+        "estimated_from_index"
+      ],
+      "description": "How thread_date was established. Only verified_on_page can be included."
+    },
+    {
+      "name": "screened_utc",
+      "type": "datetime_utc",
+      "required": true
+    },
+    {
+      "name": "screener",
+      "type": "string",
+      "required": true,
+      "description": "Team member initials."
+    },
+    {
+      "name": "sample_phase",
+      "type": "enum",
+      "required": true,
+      "allowed": [
+        "pilot",
+        "main"
+      ]
+    },
+    {
+      "name": "theme_stratum",
+      "type": "enum",
+      "required": false,
+      "allowed": [
+        "possibilities_and_constraints",
+        "player_driven_practices",
+        "agency_and_coauthorship"
+      ],
+      "description": "Primary analytical dimension: the sampling cell this thread counts toward. Must also appear in `dimensions`."
+    },
+    {
+      "name": "dimensions",
+      "type": "enum_list",
+      "required": false,
+      "allowed": [
+        "possibilities_and_constraints",
+        "player_driven_practices",
+        "agency_and_coauthorship"
+      ],
+      "description": "All analytical dimensions the discussion addresses ('|'-separated), assigned by content. A thread may have several."
+    },
+    {
+      "name": "discussion_relevance",
+      "type": "enum",
+      "required": true,
+      "allowed": [
+        "direct",
+        "substantive",
+        "incidental",
+        "none"
+      ]
+    },
+    {
+      "name": "relevance_note",
+      "type": "string",
+      "required": false,
+      "description": "One line on why, in the screener's own words. No copied post text."
+    },
+    {
+      "name": "relevance_signals",
+      "type": "criteria_list",
+      "required": false,
+      "allowed_prefix": "S",
+      "description": "Sampling-priority signals S1-S6 present in the topic."
+    },
+    {
+      "name": "mod_sense",
+      "type": "enum",
+      "required": false,
+      "allowed": [
+        "modification",
+        "moderation",
+        "cheating",
+        "vehicle_customization",
+        "mixed",
+        "not_applicable",
+        "unclear"
+      ],
+      "description": "Which sense of 'mod' the topic uses, when it occurs."
+    },
+    {
+      "name": "thread_type",
+      "type": "enum",
+      "required": false,
+      "allowed": [
+        "player_discussion",
+        "news_reaction",
+        "official_thread",
+        "recommendation_request",
+        "help_request",
+        "cross_game",
+        "other"
+      ]
+    },
+    {
+      "name": "bias_note",
+      "type": "string",
+      "required": false,
+      "description": "Potential sampling bias (e.g. news-driven thread, search-engine ranking, one dominant poster)."
+    },
+    {
+      "name": "decision",
+      "type": "enum",
+      "required": true,
+      "allowed": [
+        "include",
+        "exclude",
+        "defer"
+      ]
+    },
+    {
+      "name": "inclusion_criteria_met",
+      "type": "criteria_list",
+      "required": false,
+      "allowed_prefix": "I"
+    },
+    {
+      "name": "exclusion_reasons",
+      "type": "criteria_list",
+      "required": false,
+      "allowed_prefix": "E"
+    },
+    {
+      "name": "duplicate_of",
+      "type": "id",
+      "required": false,
+      "description": "candidate_thread_id of the earlier copy when E3 applies."
+    },
+    {
+      "name": "notes",
+      "type": "string",
+      "required": false
+    }
+  ],
+  "row_rules": [
+    "source_platform must match the referenced search_log row.",
+    "decision=include requires all of I1-I5, no exclusion reasons, a theme_stratum, a specific environment (not 'unclear'), and discussion_relevance direct or substantive.",
+    "decision=include with thread_date outside Oct 2023-Oct 2026 gives a warning (criterion I4).",
+    "decision=exclude requires at least one exclusion reason.",
+    "E3 requires duplicate_of.",
+    "A candidate_thread_id may be included at most once.",
+    "decision=include without any relevance_signals gives a warning (sampling criteria are priorities, not hard rules).",
+    "mod_sense in {moderation, cheating} with decision=include gives a warning: check that the topic is relevant for another reason.",
+    "theme_stratum must be one of `dimensions` when both are given.",
+    "decision=include requires date_verification=verified_on_page when date_verification is given.",
+    "decision=include with reply_context op_only gives a warning."
+  ],
+  "mod_sense": {
+    "modification": "Mods = player-made modifications of the game.",
+    "moderation": "Mods = board/server moderators.",
+    "cheating": "Modders / mod menus used to cheat (common in GTA Online talk).",
+    "vehicle_customization": "Modding a car with the in-game customization system (GTA).",
+    "mixed": "More than one sense in the same topic.",
+    "not_applicable": "The word 'mod' does not occur or is irrelevant.",
+    "unclear": "Sense cannot be determined."
+  },
+  "thread_type": {
+    "player_discussion": "Started by a member to discuss play, opinions or experiences.",
+    "news_reaction": "Started to share a news item, announcement or article; replies react to it.",
+    "official_thread": "|OT| or community megathread for a game.",
+    "recommendation_request": "Asking for game or mod recommendations.",
+    "help_request": "Asking for technical or gameplay help.",
+    "cross_game": "General topic (e.g. modding in general) where the game appears as one of several.",
+    "other": "Anything else; explain in bias_note."
+  }
+}

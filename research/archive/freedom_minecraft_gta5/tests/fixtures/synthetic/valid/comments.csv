@@ -1,0 +1,5 @@
+comment_id,thread_id,parent_id,created_utc,body,depth,coding_status,human_codes,agent_suggested_codes,review_status,memo,availability
+SYN-C1,SYN-T1,SYN-T1,2025-03-01T13:00:00Z,SYNTHETIC TEST TEXT - not a real Reddit comment,0,human_coded,C2|C3.technical|C6.mixed|C7.obstacle|C8.present,,approved,SYNTHETIC ROW,available
+SYN-C2,SYN-T1,SYN-C1,2025-03-01T14:00:00Z,SYNTHETIC TEST TEXT - not a real Reddit comment,1,agent_suggested,,C4,needs_human_review,SYNTHETIC ROW,available
+SYN-C3,SYN-T1,SYN-T1,2025-03-01T15:00:00Z,,0,not_coded,,,unreviewed,SYNTHETIC ROW,deleted
+SYN-C4,SYN-T2,SYN-T2,2025-04-01T13:00:00Z,SYNTHETIC TEST TEXT - not a real Reddit comment,0,human_coded,C5,C2,disagreement,SYNTHETIC ROW,available

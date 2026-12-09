@@ -1,0 +1,12 @@
+# Python >= 3.10 (tested with 3.13).
+#
+# scripts/validate_data.py and the tests use the standard library only,
+# so nothing below is needed to validate the repository:
+#   python scripts/validate_data.py
+#   python -m unittest discover -s tests -v
+#
+# Optional test runner:
+pytest==8.3.5
+#
+# Add analysis or collection dependencies here, with exact versions, only when
+# the matching phase is approved (see research/decisions.md).

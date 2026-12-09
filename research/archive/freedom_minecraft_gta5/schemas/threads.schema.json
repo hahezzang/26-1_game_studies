@@ -1,0 +1,117 @@
+{
+  "name": "threads",
+  "version": "0.2",
+  "description": "One row per Reddit discussion thread (primary unit of analysis, protocol 2.2). Required metadata from protocol section 7. Default location: data/processed/threads.csv. v0.2 (D-022): theme_stratum values renamed. Platform-specific fields (subreddit) still pending revision (P-8).",
+  "format": "CSV, UTF-8, header row required. Datetimes are ISO 8601 UTC with trailing Z (e.g. 2025-01-31T14:05:00Z).",
+  "fields": [
+    {
+      "name": "thread_id",
+      "type": "id",
+      "required": true,
+      "unique": true,
+      "description": "Platform thread identifier as obtained through the approved access method."
+    },
+    {
+      "name": "game",
+      "type": "enum",
+      "required": true,
+      "allowed": [
+        "Minecraft",
+        "GTA V"
+      ]
+    },
+    {
+      "name": "environment",
+      "type": "enum",
+      "required": true,
+      "allowed": [
+        "Minecraft",
+        "GTA V single-player",
+        "GTA Online",
+        "FiveM"
+      ],
+      "description": "GTA V single-player, GTA Online and FiveM must be labeled separately (protocol 2.1)."
+    },
+    {
+      "name": "subreddit",
+      "type": "string",
+      "required": true,
+      "description": "Community name without the r/ prefix."
+    },
+    {
+      "name": "created_utc",
+      "type": "datetime_utc",
+      "required": true
+    },
+    {
+      "name": "retrieved_utc",
+      "type": "datetime_utc",
+      "required": true
+    },
+    {
+      "name": "query",
+      "type": "string",
+      "required": true,
+      "description": "Search query that surfaced the thread; must match a query in research/search_log.csv."
+    },
+    {
+      "name": "theme_stratum",
+      "type": "enum",
+      "required": true,
+      "allowed": [
+        "possibilities_and_constraints",
+        "player_driven_practices",
+        "agency_and_coauthorship"
+      ],
+      "description": "Analytical dimension (research/search_strategy.md)."
+    },
+    {
+      "name": "selection_status",
+      "type": "enum",
+      "required": true,
+      "allowed": [
+        "candidate",
+        "included",
+        "excluded"
+      ]
+    },
+    {
+      "name": "selection_reason",
+      "type": "string",
+      "required": true,
+      "description": "Inclusion/exclusion criterion codes from research/screening_log.csv (e.g. I1|I2 or E2)."
+    },
+    {
+      "name": "access_method",
+      "type": "string",
+      "required": true,
+      "description": "The approved collection method recorded in research/decisions.md."
+    },
+    {
+      "name": "source_url",
+      "type": "url",
+      "required": false,
+      "description": "Internal use only, and only if permitted. Leave empty otherwise."
+    },
+    {
+      "name": "sample_phase",
+      "type": "enum",
+      "required": false,
+      "allowed": [
+        "pilot",
+        "main"
+      ],
+      "description": "Repository addition (decisions.md D-006)."
+    },
+    {
+      "name": "temporal_component",
+      "type": "enum",
+      "required": false,
+      "allowed": [
+        "contemporary",
+        "historical"
+      ],
+      "description": "Repository addition (decisions.md D-006). Protocol 2.4 approaches A and B."
+    }
+  ]
+}

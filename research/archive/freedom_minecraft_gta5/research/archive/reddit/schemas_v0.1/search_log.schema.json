@@ -1,0 +1,21 @@
+{
+  "name": "search_log",
+  "version": "0.1",
+  "description": "One row per executed search (protocol 3.3 step 3: search date, subreddit, query, retrieval method). File: research/search_log.csv.",
+  "format": "CSV, UTF-8, header row required. Datetimes are ISO 8601 UTC with trailing Z.",
+  "fields": [
+    {"name": "search_id", "type": "id", "required": true, "unique": true, "description": "e.g. S0001"},
+    {"name": "search_datetime_utc", "type": "datetime_utc", "required": true},
+    {"name": "searcher", "type": "string", "required": true, "description": "Team member initials (not a Reddit username)."},
+    {"name": "game", "type": "enum", "required": true, "allowed": ["Minecraft", "GTA V"]},
+    {"name": "subreddit", "type": "string", "required": true, "description": "Community name without the r/ prefix."},
+    {"name": "query", "type": "string", "required": true},
+    {"name": "theme", "type": "enum", "required": true, "allowed": ["freedom", "transformation", "agency", "authorship"], "description": "Keyword theme row from protocol 3.1."},
+    {"name": "retrieval_method", "type": "string", "required": true, "description": "e.g. manual site search, or an approved API method recorded in decisions.md."},
+    {"name": "sort_and_time_filter", "type": "string", "required": false, "description": "Sort order / time filter used, so the search can be repeated."},
+    {"name": "results_viewed", "type": "integer", "required": false, "minimum": 0},
+    {"name": "candidates_logged", "type": "integer", "required": false, "minimum": 0, "description": "Number of rows this search added to screening_log.csv."},
+    {"name": "access_limitations", "type": "string", "required": false, "description": "Errors, rate limits, private/restricted communities, missing results."},
+    {"name": "notes", "type": "string", "required": false}
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "name": "search_log",
+  "version": "0.4",
+  "description": "One row per executed search (protocol 3.3 step 3). v0.4 (D-027): source_platform adds resetera and neogaf; discovery_route added. All v0.3 rows remain valid. Earlier versions in research/archive/. File: research/search_log.csv.",
+  "format": "CSV, UTF-8, header row required. search_datetime_utc is ISO 8601 UTC with trailing Z.",
+  "fields": [
+    {
+      "name": "search_id",
+      "type": "id",
+      "required": true,
+      "unique": true,
+      "description": "e.g. S0001"
+    },
+    {
+      "name": "search_datetime_utc",
+      "type": "datetime_utc",
+      "required": true,
+      "description": "When the search was run (UTC). KST minus 9 hours."
+    },
+    {
+      "name": "searcher",
+      "type": "string",
+      "required": true,
+      "description": "Team member initials (not a site username)."
+    },
+    {
+      "name": "source_platform",
+      "type": "enum",
+      "required": true,
+      "allowed": [
+        "gamefaqs",
+        "reddit",
+        "resetera",
+        "neogaf"
+      ]
+    },
+    {
+      "name": "game",
+      "type": "enum",
+      "required": true,
+      "allowed": [
+        "Minecraft",
+        "GTA V"
+      ]
+    },
+    {
+      "name": "community",
+      "type": "string",
+      "required": true,
+      "description": "Board, subreddit or forum section as shown on the site (ResetEra: e.g. 'Gaming Forum'). 'site-wide' for searches across the whole site."
+    },
+    {
+      "name": "community_id",
+      "type": "id",
+      "required": false,
+      "description": "Board or forum-node id from the URL, if any."
+    },
+    {
+      "name": "community_platform",
+      "type": "string",
+      "required": false,
+      "description": "Hardware platform of the board (PC, PS4, PS5, Xbox One, Switch, ...)."
+    },
+    {
+      "name": "theme_stratum",
+      "type": "enum",
+      "required": true,
+      "allowed": [
+        "possibilities_and_constraints",
+        "player_driven_practices",
+        "agency_and_coauthorship"
+      ],
+      "description": "Analytical dimension (A/B/C, research/search_strategy.md) this search targets. The dimension of a thread is assigned at screening by content, not by query."
+    },
+    {
+      "name": "query",
+      "type": "string",
+      "required": true,
+      "description": "Exact text entered. Use '(browse)' when browsing a topic list without a query."
+    },
+    {
+      "name": "keyword_category",
+      "type": "enum",
+      "required": false,
+      "allowed": [
+        "possibilities",
+        "constraints",
+        "creation",
+        "modification",
+        "player_agency",
+        "desired_changes",
+        "game_specific",
+        "control_term"
+      ],
+      "description": "Row of the keyword matrix in research/search_strategy.md. control_term = a term used only to check the preliminary observation about 'freedom' (P-13)."
+    },
+    {
+      "name": "theme",
+      "type": "enum",
+      "required": false,
+      "allowed": [
+        "freedom",
+        "transformation",
+        "agency",
+        "authorship"
+      ],
+      "description": "Legacy keyword theme from protocol 3.1. Optional; prefer keyword_category."
+    },
+    {
+      "name": "retrieval_method",
+      "type": "string",
+      "required": true,
+      "description": "e.g. 'manual: ResetEra site search (browser)', 'manual: search engine site: query (browser)'. Must be a method approved in research/decisions.md."
+    },
+    {
+      "name": "discovery_route",
+      "type": "enum",
+      "required": false,
+      "allowed": [
+        "site_search",
+        "external_search_engine",
+        "forum_browsing",
+        "thread_link"
+      ],
+      "description": "How candidates were found. external_search_engine results are ranked by the engine, which can bias the sample (record it)."
+    },
+    {
+      "name": "sort_and_time_filter",
+      "type": "string",
+      "required": false,
+      "description": "Sort order, filters, pages viewed, so the search can be repeated."
+    },
+    {
+      "name": "results_viewed",
+      "type": "integer",
+      "required": false,
+      "minimum": 0
+    },
+    {
+      "name": "candidates_logged",
+      "type": "integer",
+      "required": false,
+      "minimum": 0,
+      "description": "Number of rows this search added to screening_log.csv."
+    },
+    {
+      "name": "access_limitations",
+      "type": "string",
+      "required": false,
+      "description": "Errors, login walls, purged/archived topics, missing results."
+    },
+    {
+      "name": "notes",
+      "type": "string",
+      "required": false
+    }
+  ]
+}

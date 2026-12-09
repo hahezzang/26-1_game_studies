@@ -1,0 +1,26 @@
+{
+  "name": "comments",
+  "version": "0.1",
+  "description": "One row per comment (secondary unit of analysis, protocol 2.2). Parent-child links are kept so responses can be read in context. Default location: data/processed/comments.csv (coded copy: data/coded/comments.csv).",
+  "format": "CSV, UTF-8, header row required. Datetimes are ISO 8601 UTC with trailing Z. Multi-valued code fields are '|'-separated tokens defined in research/codebook.json.",
+  "fields": [
+    {"name": "comment_id", "type": "id", "required": true, "unique": true},
+    {"name": "thread_id", "type": "id", "required": true, "references": "threads.thread_id"},
+    {"name": "parent_id", "type": "id", "required": true, "description": "Either the thread_id (top-level comment) or another comment_id in the same thread."},
+    {"name": "created_utc", "type": "datetime_utc", "required": true},
+    {"name": "body", "type": "string", "required": false, "description": "Store only if storage is permitted (protocol 6). Empty is allowed."},
+    {"name": "depth", "type": "integer", "required": true, "minimum": 0, "description": "0 for a top-level comment; parent depth + 1 otherwise."},
+    {"name": "coding_status", "type": "enum", "required": true, "allowed": ["not_coded", "agent_suggested", "human_coded", "excluded_from_coding"]},
+    {"name": "human_codes", "type": "code_list", "required": false},
+    {"name": "agent_suggested_codes", "type": "code_list", "required": false, "description": "Suggestions only; never treated as validated ground truth (protocol 5.2)."},
+    {"name": "review_status", "type": "enum", "required": true, "allowed": ["unreviewed", "needs_human_review", "disagreement", "approved"]},
+    {"name": "memo", "type": "string", "required": false},
+    {"name": "availability", "type": "enum", "required": false, "allowed": ["available", "deleted", "removed", "inaccessible"], "description": "Repository addition (decisions.md D-006). Protocol 3.3 step 8."}
+  ],
+  "row_rules": [
+    "review_status=approved requires coding_status=human_coded and non-empty human_codes.",
+    "coding_status=human_coded requires non-empty human_codes.",
+    "coding_status=agent_suggested requires non-empty agent_suggested_codes.",
+    "Dimensions with single_value=true in codebook.json (C6, C7, C8) may carry at most one value per code field."
+  ]
+}

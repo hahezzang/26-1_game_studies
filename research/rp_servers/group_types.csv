@@ -1,0 +1,24 @@
+server,group_pattern,type,source
+bongnudo1,봉누도경찰,police,namu 봉누도/집단 및 세력 (공무직)
+bongnudo1,감자병원,ems,namu 봉누도/집단 및 세력 (공무직)
+bongnudo1,정비소|택시,transit,namu 봉누도/집단 및 세력 (사업체: 불춘원샷 정비소); wwme 택시기사
+bongnudo1,더봉|흑다방|펫토피아,business,namu 봉누도/집단 및 세력 (사업체)
+bongnudo1,갱스턱|청룡|러닝|칠쌍파|우성테크닉|모범시민,crime,namu 봉누도/집단 및 세력 (갱단)
+bongnudo1,쌍창|야스|CIA|시민의\s*힘|BFC|성가대|쿠노이치,crew,namu 봉누도/집단 및 세력 (크루) + wwme
+bongnudo1,정부|도지사|총리|장관,government,namu 봉누도/집단 및 세력/정부
+bongnudo2,시청,staff,namu 봉누도 2/집단 및 세력 (공무직: 봉누도시청 = host and guides)
+bongnudo2,네오경찰,crime,namu 봉누도 2/집단 및 세력 (갱단 > 불법 사업체 > 네오경찰)
+bongnudo2,봉누도경찰청|상식방범대,police,namu 봉누도 2/집단 및 세력 (공무직)
+bongnudo2,EMS|병원,ems,namu 봉누도 2/집단 및 세력 (공무직)
+bongnudo2,방송국|기자,press,namu 봉누도 2/집단 및 세력 (공무직)
+bongnudo2,교통정비공사|교정,transit,namu 봉누도 2/집단 및 세력 (공무직)
+bongnudo2,흑수협|유렉카|씨드머니|해영|카페해영|중식해영|게이스시|로동당|아웃봉|파이트클럽|스튜디오 기특|봉니셰프|갱도|알짜비지니일수|북부벌목|성당,business,namu 봉누도 2/집단 및 세력 (공인/개인 사업체)
+bongnudo2,블랙리스트|본헤이터|미친개|부산갈매기|느와르|피트스탑|알보칠|유젖무죄|빅\s*맘|깨개\s*GANG,crime,namu 봉누도 2/집단 및 세력 (갱단)
+bongnudo2,전호상사|재진테크|길잃은|시니스터|봉벤져스|봉벤저스|CIA,crew,namu 봉누도 2/집단 및 세력 (크루/기타)
+kongbap,가이드,staff,namu 콩밥특별시
+kongbap,경찰,police,namu 콩밥특별시/집단 및 세력 (공무직)
+kongbap,EMS|중증외상|간호,ems,namu 콩밥특별시/집단 및 세력 (공무직)
+kongbap,기자|KBTBS|언론,press,namu 콩밥특별시/집단 및 세력 (공무직)
+kongbap,정비소|야스테이션|택시,transit,namu 콩밥특별시/집단 및 세력 (사업체: 차량 정비소; 일반 직업: 택시)
+kongbap,농협|골드문|흑장미|움파룸파|상련|BIG DICK|빅딕|도레미파|어드벤처|깨갱|금속노조|GIRL.?BANG|길고양이,crime,namu 콩밥특별시/집단 및 세력 (갱단)
+kongbap,LUX|클럽|영써티원|햄버거|레스토랑|메이드카페|KOI,business,namu 콩밥특별시/집단 및 세력 (사업체)

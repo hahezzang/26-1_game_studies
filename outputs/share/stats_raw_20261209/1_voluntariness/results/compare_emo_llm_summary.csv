@@ -1,0 +1,3 @@
+layer,n,exact_agree_4class,kappa_4class,n_both_polar,polarity_agree,kappa_polarity,llm_neg_share,clf_neg_share,llm_neg_share_structure_V,llm_neg_share_structure_F,clf_neg_share_structure_V,clf_neg_share_structure_F
+yt,17226,0.484,0.256,10366,0.708,0.419,0.658,0.337,0.278,0.904,0.162,0.457
+rp,1373,0.467,0.162,938,0.671,0.295,0.793,0.618,0.275,0.948,0.42,0.671

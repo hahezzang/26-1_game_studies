@@ -1,0 +1,37 @@
+query_id,server,frame,theme,query,published_after,published_before,pages
+bongnudo1-A1,bongnudo1,A,general,봉누도,2024-11-01T00:00:00Z,2026-08-01T00:00:00Z,2
+bongnudo1-A2,bongnudo1,A,general,봉누도 하이라이트,2024-11-01T00:00:00Z,2026-08-01T00:00:00Z,2
+bongnudo1-A3,bongnudo1,A,general,봉누도 정주행,2024-11-01T00:00:00Z,2026-08-01T00:00:00Z,2
+bongnudo1-B1,bongnudo1,B,repetition,봉누도 노가다,2024-11-01T00:00:00Z,2026-08-01T00:00:00Z,1
+bongnudo1-B2,bongnudo1,B,job,봉누도 낚시,2024-11-01T00:00:00Z,2026-08-01T00:00:00Z,1
+bongnudo1-B3,bongnudo1,B,job,봉누도 채광 광부,2024-11-01T00:00:00Z,2026-08-01T00:00:00Z,1
+bongnudo1-B4,bongnudo1,B,movement,봉누도 택시,2024-11-01T00:00:00Z,2026-08-01T00:00:00Z,1
+bongnudo1-B5,bongnudo1,B,movement,봉누도 운전 이동,2024-11-01T00:00:00Z,2026-08-01T00:00:00Z,1
+bongnudo1-B6,bongnudo1,B,role,봉누도 경찰 출근,2024-11-01T00:00:00Z,2026-08-01T00:00:00Z,1
+bongnudo1-B7,bongnudo1,B,role,봉누도 EMS 간호사,2024-11-01T00:00:00Z,2026-08-01T00:00:00Z,1
+bongnudo1-B8,bongnudo1,B,job,봉누도 알바 직업,2024-11-01T00:00:00Z,2026-08-01T00:00:00Z,1
+bongnudo1-B9,bongnudo1,B,slowness,봉누도 지루 노잼,2024-11-01T00:00:00Z,2026-08-01T00:00:00Z,1
+bongnudo2-A1,bongnudo2,A,general,봉누도2,2026-08-01T00:00:00Z,,2
+bongnudo2-A2,bongnudo2,A,general,봉누도2 하이라이트,2026-08-01T00:00:00Z,,2
+bongnudo2-A3,bongnudo2,A,general,봉누도2 정주행,2026-08-01T00:00:00Z,,2
+bongnudo2-B1,bongnudo2,B,repetition,봉누도2 노가다,2026-08-01T00:00:00Z,,1
+bongnudo2-B2,bongnudo2,B,job,봉누도2 낚시,2026-08-01T00:00:00Z,,1
+bongnudo2-B3,bongnudo2,B,job,봉누도2 채광 광부,2026-08-01T00:00:00Z,,1
+bongnudo2-B4,bongnudo2,B,movement,봉누도2 택시,2026-08-01T00:00:00Z,,1
+bongnudo2-B5,bongnudo2,B,movement,봉누도2 운전 이동,2026-08-01T00:00:00Z,,1
+bongnudo2-B6,bongnudo2,B,role,봉누도2 경찰 출근,2026-08-01T00:00:00Z,,1
+bongnudo2-B7,bongnudo2,B,role,봉누도2 EMS 간호사,2026-08-01T00:00:00Z,,1
+bongnudo2-B8,bongnudo2,B,job,봉누도2 알바 직업,2026-08-01T00:00:00Z,,1
+bongnudo2-B9,bongnudo2,B,slowness,봉누도2 지루 노잼,2026-08-01T00:00:00Z,,1
+kongbap-A1,kongbap,A,general,콩밥특별시,2025-05-01T00:00:00Z,,2
+kongbap-A2,kongbap,A,general,콩밥특별시 하이라이트,2025-05-01T00:00:00Z,,2
+kongbap-A3,kongbap,A,general,콩밥특별시 정주행,2025-05-01T00:00:00Z,,2
+kongbap-B1,kongbap,B,repetition,콩밥특별시 노가다,2025-05-01T00:00:00Z,,1
+kongbap-B2,kongbap,B,job,콩밥특별시 낚시,2025-05-01T00:00:00Z,,1
+kongbap-B3,kongbap,B,job,콩밥특별시 채광 광부,2025-05-01T00:00:00Z,,1
+kongbap-B4,kongbap,B,movement,콩밥특별시 택시,2025-05-01T00:00:00Z,,1
+kongbap-B5,kongbap,B,movement,콩밥특별시 운전 이동,2025-05-01T00:00:00Z,,1
+kongbap-B6,kongbap,B,role,콩밥특별시 경찰 출근,2025-05-01T00:00:00Z,,1
+kongbap-B7,kongbap,B,role,콩밥특별시 EMS 간호사,2025-05-01T00:00:00Z,,1
+kongbap-B8,kongbap,B,job,콩밥특별시 알바 직업,2025-05-01T00:00:00Z,,1
+kongbap-B9,kongbap,B,slowness,콩밥특별시 지루 노잼,2025-05-01T00:00:00Z,,1
