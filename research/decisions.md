@@ -139,3 +139,8 @@ Format: `D-### | date | decided by | decision | reason | affected files`. Newest
 - To resume: uncomment the cron line (`crontab -e`); `scripts/rp/06_chzzk_asr.py --prefetch 3`, then `--no-download`.
 - 2026-12-07 14:20: RP ASR resumed on GPUs 2 and 3 (GPUs 0–1 busy with another user's vLLM). Researcher asked for the main-study ASR cron to come back automatically afterwards: `scripts/resume_main_asr_after_rp.sh` waits for the two RP ASR processes to exit, then uncomments the cron line.
 - 2026-12-07 17:02: the agent session restarted and took its background jobs with it (GPU 2/3 ASR and the resume watcher); 35/59 VODs were done. A first re-launch of the watcher fired at once and re-enabled the cron for about a minute; it was paused again before 17:20, so no main-study run started. RP ASR now runs detached on GPU 3 (`scripts/rp/run_asr_then_resume.sh`, log `data/rp/logs/asr_20261207_1702.log`). The same script re-enables the main-study cron when ASR ends.
+
+### D-050 | 2026-12-09 | researcher | Public GitHub repository
+- Researcher chose a **public** repository with everything, including the shared unit-level CSVs: https://github.com/hahelyzzang/26-1_game_studies. The zip is attached as release `v2026-12-09`.
+- The CSVs contain public YouTube comment texts with comment and video IDs, but no commenter IDs or names. Chat appears only as aggregates. `data/` (raw collections, transcripts, chat logs, key pointers) stays off GitHub.
+- Before pushing, a scan found no key values; `scripts/probe_keys.py` contains file paths only.
