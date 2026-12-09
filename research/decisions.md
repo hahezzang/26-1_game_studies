@@ -141,6 +141,7 @@ Format: `D-### | date | decided by | decision | reason | affected files`. Newest
 - 2026-12-07 17:02: the agent session restarted and took its background jobs with it (GPU 2/3 ASR and the resume watcher); 35/59 VODs were done. A first re-launch of the watcher fired at once and re-enabled the cron for about a minute; it was paused again before 17:20, so no main-study run started. RP ASR now runs detached on GPU 3 (`scripts/rp/run_asr_then_resume.sh`, log `data/rp/logs/asr_20261207_1702.log`). The same script re-enables the main-study cron when ASR ends.
 
 ### D-050 | 2026-12-09 | researcher | Public GitHub repository
-- Researcher chose a **public** repository with everything, including the shared unit-level CSVs: https://github.com/hahelyzzang/26-1_game_studies. The zip is attached as release `v2026-12-09`.
+- Researcher chose a **public** repository. It was first pushed to the account hahelyzzang, then moved to the researcher's chosen account **hahezzang** on 2026-12-09: authors rewritten, repository recreated, release re-uploaded, hahelyzzang copy deleted.
+- Contents with everything, including the shared unit-level CSVs: https://github.com/hahezzang/26-1_game_studies. The zip is attached as release `v2026-12-09`.
 - The CSVs contain public YouTube comment texts with comment and video IDs, but no commenter IDs or names. Chat appears only as aggregates. `data/` (raw collections, transcripts, chat logs, key pointers) stays off GitHub.
 - Before pushing, a scan found no key values; `scripts/probe_keys.py` contains file paths only.
