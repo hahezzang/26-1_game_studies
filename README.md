@@ -13,7 +13,7 @@ Game Studies final project (2026-1), Topic 6. How is slowness designed and exper
 | Main study: GTA V vs RDR2 slowness on YouTube | [FINDINGS.md](FINDINGS.md) |
 | Voluntary / instrumental / forced slowness and emotion (professor feedback) | [outputs/vif/RESULTS_vif.md](outputs/vif/RESULTS_vif.md), plan: [research/voluntariness_context.md](research/voluntariness_context.md), coding guide: [research/coding_guide_vif.md](research/coding_guide_vif.md) |
 | RP servers 봉누도 · 봉누도 2 · 콩밥특별시 | [research/rp_servers/FINDINGS_rp.md](research/rp_servers/FINDINGS_rp.md), [design_analysis.md](research/rp_servers/design_analysis.md) |
-| Statistical raw data for the team (unit-level CSVs + all result tables) | [outputs/share/stats_raw_20261209/](outputs/share/stats_raw_20261209/) (README inside); zip under Releases |
+| Statistical raw data for the team (unit-level CSVs + all result tables) | [outputs/share/stats_raw_20261210/](outputs/share/stats_raw_20261210/) (README inside); zip under Releases |
 | Every methodological decision | [research/decisions.md](research/decisions.md) |
 | Open tasks | [TODO.md](TODO.md) |
 

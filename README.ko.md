@@ -135,13 +135,13 @@
 - RP 발화에는 캐릭터 연기가 섞여 있다.
 
 ## 6. 남은 일 (`TODO.md`)
-1. 조원 2인이 302건을 각자 코딩하고 일치도(κ)를 낸다: `outputs/share/stats_raw_20261209/1_voluntariness/human_coding/vif_human_sample.csv`. LLM 답 파일은 코딩이 끝난 뒤에 연다.
+1. 조원 2인이 302건을 각자 코딩하고 일치도(κ)를 낸다: `outputs/share/stats_raw_20261210/1_voluntariness/human_coding/vif_human_sample.csv`. LLM 답 파일은 코딩이 끝난 뒤에 연다.
 2. 감정 라벨 100건을 사람이 확인한다.
 3. 설문에 '선택 / 필수' 비네트를 넣는다. 자발성 효과를 인과적으로 검정할 수 있는 유일한 방법이다.
 4. RP 방송 안에서 자발 구간과 강제 구간의 채팅 감정을 비교한다.
 
 ## 7. 데이터 쓰는 법
-- 공유 묶음: [outputs/share/stats_raw_20261209/](outputs/share/stats_raw_20261209/). 폴더 안 README에 변수 설명이 있다.
+- 공유 묶음: [outputs/share/stats_raw_20261210/](outputs/share/stats_raw_20261210/). 폴더 안 README에 변수 설명이 있다.
 - CSV는 엑셀로 열어도 한글이 깨지지 않는다(UTF-8 BOM).
 - 댓글 원문은 공개 YouTube 텍스트이고, 작성자 ID와 이름은 없다. 보고서에 인용할 때도 작성자 이름은 쓰지 않는다.
 - 원본 전체(댓글, 받아쓰기, 채팅 로그)는 연구 서버의 `data/`에만 있다.
