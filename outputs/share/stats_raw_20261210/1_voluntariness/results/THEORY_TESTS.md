@@ -189,6 +189,81 @@ Adaptation predicts negative day_c; exhaustion predicts positive slopes for publ
 (all 72 rows in theory_E_rp_time.csv)
 ---
 
+## Interpretation (English)
+
+Everything rests on LLM and classifier codes. These are **exploratory** results and must be re-run after the 302-item human double-coding.
+
+### A. The signature emotion of forced slowness is reactance, not boredom
+- **YouTube**, odds ratios vs voluntary slowness:
+  - annoyance/anger: forced 4.2, instrumental 2.2
+  - disappointment/sadness: forced 3.5
+  - boredom: forced 1.8, instrumental 1.6
+- Forced slowness is marked more by **reactance** than by boredom, as psychological reactance theory predicts (Brehm, 1966).
+- **Korean RP comments:**
+  - reactance: forced 2.8, instrumental 2.2
+  - boredom: forced 2.1
+  - tiredness: forced 1.7; the instrumental contrast is not significant (1.4)
+- The prediction "instrumental → fatigue" (opportunity-cost and JD-R accounts) is only weakly supported at the comment level. In the earlier stance-based models, the instrumental-stance OR for tiredness was 2.4.
+
+### B. Secondary control and reappraisal: supported (YouTube)
+- **Among forced-by-design units:**
+  - 61 % of those where the speaker embraces the slowness (stance V) use reappraisal vocabulary: immersive, realism, slow burn, atmosphere, 낭만…
+  - 39 % of those where the speaker feels forced do so.
+  - OR 2.00 [1.55–2.57].
+- People who enjoy imposed slowness reinterpret it. This fits secondary control (Rothbaum, Weisz & Snyder, 1982) and cognitive reappraisal (Gross, 1998). It also fits the main finding that "realism" works as a vocabulary of justification.
+- **Caveats:**
+  - Some reappraisal terms (realism, immersion) are also cues for a voluntary stance.
+  - The RP layer has only 2 such units, so it cannot be tested there.
+
+### C. Mediation: about 80 % of the emotional effect runs through the speaker's stance, but the estimate is fragile
+- **YouTube, negative emotion:**
+  - a (design → stance) = 0.83, b = 0.28
+  - indirect effect 0.23 [0.20–0.25], direct 0.06
+  - proportion mediated 80 % [69–88 %], similar for GTA V and RDR2
+- **Boredom:** the indirect effect exceeds the total effect. Forced design by itself adds almost no boredom; *experiencing* it as forced does.
+- **RP:** only 봉누도 2 shows a significant indirect effect on negative emotion (0.21 [0.00–0.46]).
+- **Company:** moderation by together vs alone cannot be judged (132 and 122 "together" units; very wide intervals).
+- **Key limitation:** a = 0.83 means the LLM coded design and stance almost identically. Mismatches are rare, so the mediation estimate is unstable and exposed to circularity. **This analysis must be redone after human coding.**
+
+### D. Latent classes
+**YouTube, k = 6 (BIC)**
+
+| Class | GTA V | RDR2 |
+|---|---|---|
+| Content wanderers: voluntary, positive | 13 % | 18 % |
+| Neutral voluntary | 17 % | 13 % |
+| **Resisters**: forced–forced, negative, bored | 19 % | **30 %** |
+| Detached describers: forced, no stance | 4 % | 3 % |
+| **Grinders**: instrumental–instrumental | **25 %** | 5 % |
+| **Resigned / ambivalent**: forced–forced but no negative emotion, 50 % positive, 38 % bored | 22 % | **31 %** |
+
+- RDR2 has as many *resigned/ambivalent* commenters as resisters.
+- GTA V's grinders match the main study's GTA Online grind result.
+
+**RP, k = 5.** Shares describe each server's own composition and are not ranked across servers.
+- content (voluntary, positive): 9–12 %
+- voluntary but negative: 3–6 %
+- **forced but laughing** (forced–forced, 92 % positive; ㅋㅋ-style hardship stories): 봉누도 45 %, 콩밥특별시 42 %, 봉누도 2 26 %
+- **forced resisters** (negative, bored, tired): 봉누도 35 %, 콩밥특별시 39 %, 봉누도 2 49 %
+- grinders: 6–7 %
+- 봉누도 2 has the largest resister share. This matches the design analysis, in which the community says labour crowded out role-play.
+
+### E. RP time model: mostly null
+- The mixed models with a VOD random intercept are more conservative than the earlier GEE phase comparison. Only 2 of 72 coefficients reach p < .1:
+  - 봉누도: chat negativity during job minutes falls by 0.8 percentage points per server day (adaptation, p = .03).
+  - 콩밥특별시: public-role job minutes have a steeper negative slope (toward exhaustion, p = .054).
+- Adaptation vs exhaustion shows only in direction. 12–21 VODs per server cannot separate the two.
+
+### Overall
+The context → structure → stance → emotion chain is supported by:
+1. the forced → reactance mapping;
+2. reappraisal among those who embrace imposed slowness;
+3. the stance carrying most of the design effect.
+
+Point 3 depends on human validation because of coding circularity. The moderating roles of company and time cannot be judged with the present samples. A survey vignette (optional vs required × alone vs together) is the cleanest test.
+
+---
+
 ## 해석 요약 (한국어)
 
 모든 결과는 LLM과 감정 분류기 코드에 기반한 **탐색적 결과**다. 사람 302건 코딩으로 검증한 뒤 다시 돌려야 한다.
