@@ -1,0 +1,9 @@
+layer,emotion,contrast,OR,lo,hi,p
+yt,reactance,I vs V,2.228,1.785,2.782,0.0
+yt,reactance,F vs V,4.205,3.513,5.034,0.0
+yt,boredom,I vs V,1.586,1.325,1.898,0.0
+yt,boredom,F vs V,1.819,1.498,2.208,0.0
+yt,sadness_disappoint,I vs V,1.911,1.63,2.241,0.0
+yt,sadness_disappoint,F vs V,3.483,2.986,4.062,0.0
+yt,enjoy_calm,I vs V,0.477,0.409,0.556,0.0
+yt,enjoy_calm,F vs V,0.321,0.291,0.355,0.0
