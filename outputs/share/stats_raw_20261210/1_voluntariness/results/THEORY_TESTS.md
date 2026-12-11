@@ -1,5 +1,61 @@
 # Theory tests (exploratory; LLM + classifier codes, not human-validated)
 
+## How to read the statistics in this file
+
+Read this before the tables. Variable definitions are the same as in `RESULTS_vif.md`.
+- **Unit:** one comment, or one 60-second VOD window in E.
+- **V / I / F:** voluntary / instrumental / forced. `structure` is the design status, `stance` is the speaker's framing; both LLM-coded.
+- **Emotion flags:** 1 when any emotion in the group has classifier probability ≥ 0.3.
+- **OR, 95 % CI, p, GEE clustered by video:** explained in `RESULTS_vif.md` § "How to read the statistics". In short: the OR is the ratio of odds versus voluntary; a CI excluding 1 means a reliable difference; GEE keeps comments from one video from counting as independent evidence.
+
+**A. Discrete emotion profiles**
+- The emotion groups are chosen to match theories: reactance (annoyance/anger), boredom, tiredness, enjoyment/calm.
+- The tables give the **share** of units with each emotion by structure, and by stance.
+- The GEE table gives the **OR versus V**, adjusted for game/server. The question is *which* emotion rises most under F: if reactance rises more than boredom, forced slowness is felt mainly as a constraint on freedom.
+
+**B. Reappraisal vocabulary**
+- `reappraisal` = 1 if the comment contains words that reinterpret slowness positively (immersive, realism, slow burn, atmosphere, 힐링, 낭만…). The list is in `scripts/vif/10_theory_tests.py`.
+- The table gives the share of such comments in each structure × stance cell.
+- The test sentence uses only forced-by-design units and asks whether a voluntary stance carries more reappraisal words (GEE OR).
+
+**C. Mediation**
+Mediation asks how much of the effect of X on Y travels *through* M.
+
+- **Variables:**
+  - X = structure F (1) vs V (0)
+  - M = stance F (1) vs other (0)
+  - Y = an emotion flag
+- **Estimation.** Linear probability models (ordinary regressions on 0/1 outcomes, so coefficients read as changes in probability), with game/server dummies:
+  - `a` from M ~ X: how much forced design raises the probability of a forced stance. 0.83 = +83 percentage points.
+  - `b` and `direct` from Y ~ X + M:
+    - `b` = how much a forced stance raises the emotion, holding design fixed
+    - `direct` = how much forced design raises the emotion *not* through stance
+- **Derived quantities:**
+  - **indirect = a × b**: the part of the effect carried by stance
+  - **total = indirect + direct**
+  - **prop_mediated = indirect / total**
+  - If the direct effect has the opposite sign, prop_mediated can exceed 1 or be negative. That means the design alone works against the emotion (a "suppression" pattern), not that something is wrong.
+- **Bootstrap CIs (indirect_ci, prop_ci).** Whole **videos** are resampled with replacement 500 times and everything is re-estimated each time. The 2.5th and 97.5th percentiles form the CI. Resampling videos rather than comments respects the clustering.
+- **Moderated mediation.** The same mediation run separately in subgroups (game/server, together vs alone). If the indirect-effect CIs of two subgroups do not overlap, the mediation differs between them.
+- **Main caution.** A very large `a` means X and M are nearly the same variable, so the split into direct and indirect is unstable.
+
+**D. Latent class analysis (LCA)**
+- LCA assumes there are a few hidden *types* of comment. Each type has its own probability of every code: structure, stance, together, and the emotion flags.
+- The model estimates the types and assigns every comment to its most likely type.
+- **k.** The number of types. Models with k = 2–6 were fitted (StepMix package, categorical indicators, 3 random starts each).
+- **BIC.** A fit measure that penalises complexity; lower is better. The BIC-best k is reported, and all BIC values are listed so you can see whether the gains are small.
+- **Profile table.** One row per class. `n` is the number of units; the other columns are the share of units in that class with each code. For example, `struct_F 0.90, NEG 1.00` means 90 % of the class is forced by design and all of it is negative.
+- The **class names** in the interpretation (resisters, grinders, …) are our reading of these profiles, not model output.
+- **Class shares by game/server.** Each column sums to 1. It shows how common each type is within one game or server.
+
+**E. RP time model (linear mixed model)**
+- **Unit and outcome.** Unit = one minute of a VOD in an activity (waiting, job, duty, travel). Outcome = share of viewer chat messages with NEG / BORED / TIRED in that minute.
+- **Model:** `outcome ~ day_c × public_role`, with a **random intercept per VOD**. Every VOD gets its own baseline level, which handles repeated minutes from the same broadcast.
+- **day_c.** The server day minus that server's mean day. Its coefficient is the change in the chat share **per server day** for non-public roles. −0.008 = 0.8 percentage points less per day.
+- **day_c:public_role.** How much steeper or flatter the per-day slope is for public roles (police / EMS / press / transit) than for other roles.
+- **Predictions.** Adaptation (hedonic adaptation) predicts negative slopes for negative emotions. Exhaustion (JD-R) predicts positive slopes, especially for public roles.
+- Only rows with p < .1 are printed here; all 72 are in `theory_E_rp_time.csv`.
+
 ## A. Discrete emotions by structure (yt)
 
 Share of units with each emotion:

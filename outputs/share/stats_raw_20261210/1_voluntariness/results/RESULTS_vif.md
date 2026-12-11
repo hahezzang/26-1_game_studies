@@ -4,6 +4,59 @@ Plan and literature: `research/voluntariness_context.md`. Coding rules: `researc
 Scripts: `scripts/vif/01–05`. **All codes are LLM-assisted (Qwen3-32B-AWQ, temperature 0) and provisional until the
 302-item human double-coding (`data/coded/vif_human_sample.csv`) is done.**
 
+## How to read the statistics in this file
+
+Read this before the tables. Each item says what the number is, how it is computed here, and how to read it.
+
+**Units and codes**
+- **Unit.** One YouTube comment (GTA V/RDR2 or Korean RP layer) or, in the RP early-vs-late section, one 60-second window of a streamer's VOD.
+- **about_slow.** The LLM's yes/no judgement of whether the unit is really about slowness of play. Only `yes` units enter the analyses. This removes false hits such as "slowed + reverb" or "waiting for the next upload".
+- **structure / stance (V, I, F).**
+  - V = voluntary, I = instrumental, F = forced.
+  - `structure` is the activity's status in the game's design; `stance` is how the speaker frames it.
+  - Both were coded by the LLM, which is why they can be circular. The design-status table (`research/design_status_table.md`) is the fix.
+
+**Emotion variables**
+- **NEG / POS / BORED / TIRED.** 0/1 flags per unit, set from emotion classifiers that are independent of the LLM.
+  - English: GoEmotions model, 27 emotions. Korean: KOTE model, 44 emotions.
+  - Each classifier gives every emotion a probability from 0 to 1. A flag is 1 when **any** emotion in its group scores ≥ 0.3. The groups are listed in the Data section.
+  - 0.3 is a conventional cut-off for multi-label emotion models and has not been tuned on our data.
+- **Share** (e.g. "NEG 0.46"). The proportion of units with the flag = 1; 0.46 means 46 %.
+
+**Effect sizes and uncertainty**
+- **Odds ratio (OR).** How much more likely an outcome is in one group than in the reference group, on the odds scale.
+  - Odds = p / (1 − p). OR = odds in group ÷ odds in reference.
+  - OR 1 means no difference; OR 3.94 means the odds are about four times higher; OR 0.37 means about one third.
+  - The reference group here is always **V** (voluntary). For a rare outcome, OR is close to the ratio of shares.
+- **95 % CI** `[lo–hi]`. The range of effect sizes compatible with the data. For an OR, a CI that excludes 1 means the difference is unlikely to be chance alone.
+- **p.** The probability of a result this large if there were really no difference. p < .05 is the usual threshold.
+  - Many tests were run in this file. A single p near .05 is weak evidence; consistent patterns across tables matter more.
+
+**Models**
+- **GEE logistic regression (generalized estimating equations).** A regression for a 0/1 outcome that allows units from the same video to be correlated.
+  - Comments under one video share a topic, an audience and often a thread. Treating them as independent would make the p-values far too small.
+  - GEE groups units by **cluster = video** (or VOD), assumes one common correlation within a cluster ("exchangeable"), and uses cluster-robust ("sandwich") standard errors.
+  - This is the same principle as D-042 in the main study.
+- **Controls.** "Controlling for object and game/server" means the model compares V/I/F *within* the same kind of slow thing (travel with travel, animations with animations) and the same game. This rules out "forced is negative only because forced things are travel".
+- **Structure × stance table.** Plain shares in each combination, with no model. It shows where emotion follows the design and where it follows the speaker.
+- **H3 (company).** The same GEE, run only on forced units: outcome ~ together (vs alone) + game.
+
+**Method comparison: classifier vs LLM**
+- **Agreement.** The share of units where the two methods give the same label.
+  - "4-class" uses positive / negative / mixed / neutral.
+  - "Polarity" uses only the units where both methods say positive or negative.
+- **Cohen's κ (kappa).** Agreement corrected for the agreement two random labellers would reach by chance. Rough reading: < 0.2 slight, 0.2–0.4 fair, 0.4–0.6 moderate, 0.6–0.8 substantial, > 0.8 almost perfect (Landis & Koch, 1977).
+- **Confusion matrix** (`compare_emo_llm_*.csv`). Rows = LLM label, columns = classifier label, cells = counts.
+
+**RP early vs late section**
+- **Phase.** Each server's days are split into thirds (early / mid / late). Only early and late are compared, and each server separately.
+- **Time use.** The share of all coded minutes in a phase that fall into each activity. Columns sum to 1 within a server and phase.
+- **chat_* shares.** For each minute, the share of viewer chat messages flagged NEG / POS / BORED / TIRED by KOTE (each message scored separately, then averaged over the minute). **chat_rate** = chat messages in that minute.
+- **effect, scale = OR.** For 0/1 outcomes (structure shares, speech flags): the GEE odds ratio, late vs early, clustered by VOD and adjusted for role.
+- **effect, scale = diff.** For continuous outcomes (chat shares, chat rate): the late-minus-early difference from a Gaussian GEE. For example, −0.085 = 8.5 percentage points lower late.
+- **within-streamer table.** Plain means for streamers sampled in both phases. Comparing a person with themselves removes who-was-sampled effects.
+- **Few clusters.** With 12–14 VODs per server, cluster-robust standard errors are too small. Treat these p-values as optimistic.
+
 ## Data
 | Layer | Units | About slowness (LLM) |
 |---|---|---|
