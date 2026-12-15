@@ -1,0 +1,9 @@
+group,when,n,NEG,POS,BORED,TIRED,stanceV
+bongnudo1,during_or_1wk,182,0.544,0.648,0.176,0.066,0.11
+bongnudo1,1wk_6mo,164,0.61,0.598,0.207,0.134,0.201
+bongnudo1,over_6mo,61,0.459,0.59,0.213,0.131,0.066
+bongnudo2,during_or_1wk,410,0.729,0.437,0.383,0.176,0.195
+bongnudo2,1wk_6mo,105,0.705,0.467,0.286,0.219,0.114
+kongbap,during_or_1wk,174,0.77,0.494,0.259,0.121,0.08
+kongbap,1wk_6mo,100,0.54,0.67,0.15,0.1,0.23
+kongbap,over_6mo,22,0.318,0.773,0.0,0.091,0.182

@@ -1,0 +1,9 @@
+object,before_n,after_n,before_pct,after_pct
+duty,387,387,28.2,31.8
+waiting,432,277,31.5,22.7
+grind,213,213,15.5,17.5
+travel,193,193,14.1,15.8
+story,58,58,4.2,4.8
+other,45,45,3.3,3.7
+chores,38,38,2.8,3.1
+animation,7,7,0.5,0.6
