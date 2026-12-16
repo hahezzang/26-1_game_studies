@@ -1,0 +1,13 @@
+layer,field,n,agree,kappa
+yt,about_slow,3000,0.818,0.627
+yt,object,950,0.714,0.643
+yt,structure,950,0.645,0.424
+yt,stance,950,0.66,0.475
+yt,social,950,0.285,0.016
+yt,valence,950,0.815,0.629
+rp,about_slow,1500,0.786,0.362
+rp,object,139,0.799,0.686
+rp,structure,139,0.748,0.295
+rp,stance,139,0.719,0.298
+rp,social,139,0.23,0.048
+rp,valence,139,0.777,0.343

@@ -14,6 +14,7 @@ Game Studies final project (2026-1), Topic 6. How is slowness designed and exper
 | Voluntary / instrumental / forced slowness and emotion (professor feedback) | [outputs/vif/RESULTS_vif.md](outputs/vif/RESULTS_vif.md), plan: [research/voluntariness_context.md](research/voluntariness_context.md), coding guide: [research/coding_guide_vif.md](research/coding_guide_vif.md) |
 | Theory tests: context → structure → stance → emotion (appraisal, SDT, reactance, reappraisal; mediation, LCA) | [outputs/vif/THEORY_TESTS.md](outputs/vif/THEORY_TESTS.md), framework: [research/theory_framework.md](research/theory_framework.md) |
 | Follow-ups after the paper draft review (upload-waiting fix, together vs alone, hindsight, person vs system waiting) | [outputs/vif/FOLLOWUPS.md](outputs/vif/FOLLOWUPS.md) |
+| Pilot robustness without human coding (design-table structure, second LLM coder, thresholds) | [outputs/vif/ROBUSTNESS.md](outputs/vif/ROBUSTNESS.md) |
 | RP servers 봉누도 · 봉누도 2 · 콩밥특별시 | [research/rp_servers/FINDINGS_rp.md](research/rp_servers/FINDINGS_rp.md), [design_analysis.md](research/rp_servers/design_analysis.md) |
 | Statistical raw data for the team (unit-level CSVs + all result tables) | [outputs/share/stats_raw_20261210/](outputs/share/stats_raw_20261210/) (README inside); zip under Releases |
 | Every methodological decision | [research/decisions.md](research/decisions.md) |

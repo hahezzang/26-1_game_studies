@@ -29,6 +29,12 @@ Each server is described on its own (no cross-server comparison). Lens: slow pla
 - [x] RP early vs late, same activity, per server → `outputs/vif/rp_phase_*` (exploratory; 12–14 VODs/server)
 - [ ] RP within-VOD: voluntary vs imposed windows × chat emotion (windows now coded: data/vif/llm_rpwin.csv)
 
+## Pilot robustness (no human coding; 2026-12-16) → `outputs/vif/ROBUSTNESS.md`
+- [x] ① design-table structure (activity extraction + mapping)
+- [x] ② second LLM coder κ (EXAONE-3.5-7.8B)
+- [x] ③ emotion threshold sensitivity
+- [ ] Reflect in the Overleaf paper. **Do not touch the Overleaf-linked repo until the researcher says so (teammate editing).**
+
 ## Topic 6 (GTA V vs RDR2) — carried over from FINDINGS.md §5
 
 - [ ] Lexicon precision check (200 flagged comments)
